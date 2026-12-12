@@ -1,0 +1,1434 @@
+{
+  "project": "Nha Tam Dan",
+  "language": "vi",
+  "lot": {
+    "width": 13.1,
+    "depth": 8.5,
+    "front": "S"
+  },
+  "defaults": {
+    "wall_thickness": 0.2,
+    "interior_wall_thickness": 0.1,
+    "floor_height": 3.2,
+    "slab": 0.15
+  },
+  "materials": {
+    "roof_tile": {
+      "color": "#222a34",
+      "roughness": 0.5
+    },
+    "gravel": {
+      "color": "#cfc6b4",
+      "roughness": 1.0
+    },
+    "paint_ivory": {
+      "color": "#f1ece3",
+      "roughness": 0.85
+    },
+    "stone_split": {
+      "color": "#4a4846",
+      "roughness": 0.9
+    },
+    "marble_white": {
+      "color": "#ece9e4",
+      "roughness": 0.12
+    },
+    "tile_marble_cream": {
+      "color": "#e6dccd",
+      "roughness": 0.12
+    },
+    "wood_walnut": {
+      "color": "#4a2f1f",
+      "roughness": 0.45
+    },
+    "wood_oak": {
+      "color": "#9a6f47",
+      "roughness": 0.4
+    },
+    "tile_wc": {
+      "color": "#bdb8b0",
+      "roughness": 0.25
+    },
+    "stone_outdoor": {
+      "color": "#b9b3a8",
+      "roughness": 0.6
+    },
+    "leather_champagne": {
+      "color": "#b9a283",
+      "roughness": 0.5
+    },
+    "fabric_cream": {
+      "color": "#e4ddd0",
+      "roughness": 0.95
+    },
+    "tv_black": {
+      "color": "#0d0d0d",
+      "roughness": 0.15
+    },
+    "cabinet_white": {
+      "color": "#f2f0ec",
+      "roughness": 0.4
+    },
+    "brass": {
+      "color": "#b8955a",
+      "roughness": 0.3,
+      "metallic": 1.0
+    },
+    "plant": {
+      "color": "#2f5223",
+      "roughness": 0.8
+    }
+  },
+  "floors": [
+    {
+      "id": "F1",
+      "name": "Tầng trệt",
+      "elevation": 0.45,
+      "height": 3.2,
+      "rooms": [
+        {
+          "id": "passage",
+          "name": "Lối đi nội bộ",
+          "rect": [
+            0,
+            0,
+            8.6,
+            2
+          ],
+          "floor_material": "tile_marble_cream"
+        },
+        {
+          "id": "bed1",
+          "name": "Phòng ngủ 1",
+          "rect": [
+            0,
+            2,
+            3.5,
+            5
+          ],
+          "floor_material": "wood_oak",
+          "label_at": [
+            2.4,
+            5.8
+          ]
+        },
+        {
+          "id": "wc_back",
+          "name": "WC (PN1)",
+          "rect": [
+            3.5,
+            5,
+            1.6,
+            2
+          ],
+          "floor_material": "tile_wc"
+        },
+        {
+          "id": "wc_front",
+          "name": "WC (PN2)",
+          "rect": [
+            3.5,
+            2,
+            1.6,
+            2
+          ],
+          "floor_material": "tile_wc"
+        },
+        {
+          "id": "closets",
+          "name": "Tủ âm tường",
+          "rect": [
+            3.5,
+            4,
+            1.6,
+            1
+          ],
+          "floor_material": "wood_oak",
+          "show_label": false
+        },
+        {
+          "id": "bed2",
+          "name": "Phòng ngủ 2",
+          "rect": [
+            5.1,
+            2,
+            3.5,
+            5
+          ],
+          "floor_material": "wood_oak",
+          "label_at": [
+            7.4,
+            5.8
+          ]
+        },
+        {
+          "id": "corridor",
+          "name": "Hành lang vườn lộ thiên (đón nắng trời)",
+          "rect": [
+            0,
+            7,
+            8.6,
+            1.5
+          ],
+          "floor_material": "stone_outdoor",
+          "label_at": [
+            4.3,
+            7.6
+          ]
+        },
+        {
+          "id": "living",
+          "name": "Phòng khách + bếp",
+          "rect": [
+            8.6,
+            0,
+            4.5,
+            8.5
+          ],
+          "floor_material": "tile_marble_cream",
+          "label_at": [
+            10.0,
+            0.75
+          ]
+        }
+      ],
+      "walls": [
+        {
+          "id": "front",
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            13.1,
+            0
+          ],
+          "material": "paint_ivory"
+        },
+        {
+          "id": "left",
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            0,
+            8.5
+          ],
+          "material": "paint_ivory"
+        },
+        {
+          "id": "back",
+          "a": [
+            0,
+            8.5
+          ],
+          "b": [
+            13.1,
+            8.5
+          ],
+          "material": "paint_ivory"
+        },
+        {
+          "id": "right",
+          "a": [
+            13.1,
+            0
+          ],
+          "b": [
+            13.1,
+            8.5
+          ],
+          "material": "paint_ivory"
+        },
+        {
+          "id": "passage_rooms",
+          "a": [
+            0,
+            2
+          ],
+          "b": [
+            8.6,
+            2
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "rooms_corridor",
+          "a": [
+            0,
+            7
+          ],
+          "b": [
+            8.6,
+            7
+          ],
+          "material": "paint_ivory"
+        },
+        {
+          "id": "bed2_living",
+          "a": [
+            8.6,
+            2
+          ],
+          "b": [
+            8.6,
+            7
+          ],
+          "material": "paint_ivory"
+        },
+        {
+          "id": "bed1_wc_front",
+          "a": [
+            3.5,
+            2
+          ],
+          "b": [
+            3.5,
+            4
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "bed1_wc_back",
+          "a": [
+            3.5,
+            5
+          ],
+          "b": [
+            3.5,
+            7
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "wc_bed2_front",
+          "a": [
+            5.1,
+            2
+          ],
+          "b": [
+            5.1,
+            4
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "wc_bed2_back",
+          "a": [
+            5.1,
+            5
+          ],
+          "b": [
+            5.1,
+            7
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "wc_closet_front",
+          "a": [
+            3.5,
+            4
+          ],
+          "b": [
+            5.1,
+            4
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "wc_closet_back",
+          "a": [
+            3.5,
+            5
+          ],
+          "b": [
+            5.1,
+            5
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "closet_divider",
+          "a": [
+            4.3,
+            4
+          ],
+          "b": [
+            4.3,
+            5
+          ],
+          "kind": "interior",
+          "material": "paint_ivory"
+        },
+        {
+          "id": "corridor_living",
+          "a": [
+            8.6,
+            7.0
+          ],
+          "b": [
+            8.6,
+            8.5
+          ],
+          "material": "paint_ivory"
+        }
+      ],
+      "openings": [
+        {
+          "wall": "front",
+          "kind": "window",
+          "at": 0.35,
+          "width": 3.8,
+          "sill": 0.05,
+          "height": 2.7,
+          "mullions": 2,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "front",
+          "kind": "window",
+          "at": 4.55,
+          "width": 3.8,
+          "sill": 0.05,
+          "height": 2.7,
+          "mullions": 2,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "front",
+          "kind": "glass_door",
+          "at": 9.6,
+          "width": 2.4,
+          "height": 2.7,
+          "mullions": 1,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "left",
+          "kind": "opening",
+          "at": 7.15,
+          "width": 1.2,
+          "height": 2.6,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "right",
+          "kind": "window",
+          "at": 0.25,
+          "width": 1.2,
+          "sill": 0.45,
+          "height": 2.4,
+          "mullions": 1,
+          "transoms": 2,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "right",
+          "kind": "window",
+          "at": 1.6,
+          "width": 1.2,
+          "sill": 0.45,
+          "height": 2.4,
+          "mullions": 1,
+          "transoms": 2,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "right",
+          "kind": "window",
+          "at": 2.95,
+          "width": 1.2,
+          "sill": 0.45,
+          "height": 2.4,
+          "mullions": 1,
+          "transoms": 2,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "right",
+          "kind": "window",
+          "at": 6.5,
+          "width": 1.4,
+          "sill": 1.1,
+          "height": 1.2,
+          "mullions": 1,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "rooms_corridor",
+          "kind": "glass_door",
+          "at": 0.15,
+          "width": 3.25,
+          "height": 2.7,
+          "mullions": 2,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "rooms_corridor",
+          "kind": "glass_door",
+          "at": 5.2,
+          "width": 3.3,
+          "height": 2.7,
+          "mullions": 2,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "passage_rooms",
+          "kind": "sliding_door",
+          "at": 2.35,
+          "width": 0.95,
+          "slide": "left",
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "passage_rooms",
+          "kind": "sliding_door",
+          "at": 5.4,
+          "width": 0.95,
+          "slide": "right",
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "bed1_wc_back",
+          "kind": "door",
+          "at": 1.2,
+          "width": 0.7,
+          "swing": "right",
+          "flip": true,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "wc_bed2_front",
+          "kind": "door",
+          "at": 0.1,
+          "width": 0.7,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "left",
+          "kind": "glass_door",
+          "at": 0.3,
+          "width": 1.4,
+          "height": 2.7,
+          "mullions": 1,
+          "frame_material": "metal_dark"
+        },
+        {
+          "wall": "corridor_living",
+          "kind": "glass_door",
+          "at": 0.05,
+          "width": 1.4,
+          "height": 2.7,
+          "mullions": 1,
+          "frame_material": "metal_dark"
+        }
+      ],
+      "props": [
+        {
+          "name": "desk1",
+          "label": "Bàn làm việc",
+          "rect": [
+            0.6,
+            5.7,
+            0.6,
+            1.2
+          ],
+          "h": 0.75,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "chair1",
+          "rect": [
+            0.1,
+            6.1,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "bed1",
+          "label": "Giường 1.8×2.0",
+          "rect": [
+            0.1,
+            3.2,
+            2.0,
+            1.8
+          ],
+          "h": 0.5,
+          "material": "fabric_cream"
+        },
+        {
+          "name": "nightstand1",
+          "rect": [
+            0.1,
+            2.65,
+            0.45,
+            0.45
+          ],
+          "h": 0.5,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "desk2",
+          "label": "Bàn làm việc",
+          "rect": [
+            5.7,
+            5.7,
+            0.6,
+            1.2
+          ],
+          "h": 0.75,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "chair2",
+          "rect": [
+            5.2,
+            6.1,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "bed2",
+          "label": "Giường 1.8×2.0",
+          "rect": [
+            6.5,
+            3.2,
+            2.0,
+            1.8
+          ],
+          "h": 0.5,
+          "material": "fabric_cream"
+        },
+        {
+          "name": "nightstand2",
+          "rect": [
+            8.05,
+            2.65,
+            0.45,
+            0.45
+          ],
+          "h": 0.5,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "closet1",
+          "rect": [
+            3.55,
+            4.05,
+            0.7,
+            0.9
+          ],
+          "h": 2.4,
+          "material": "wood_walnut",
+          "label": "Tủ"
+        },
+        {
+          "name": "closet2",
+          "rect": [
+            4.35,
+            4.05,
+            0.7,
+            0.9
+          ],
+          "h": 2.4,
+          "material": "wood_walnut",
+          "label": "Tủ"
+        },
+        {
+          "name": "plant_1",
+          "rect": [
+            1.0,
+            8.05,
+            0.4,
+            0.4
+          ],
+          "h": 1.2,
+          "material": "plant"
+        },
+        {
+          "name": "plant_2",
+          "rect": [
+            3.0,
+            8.05,
+            0.4,
+            0.4
+          ],
+          "h": 0.9,
+          "material": "plant"
+        },
+        {
+          "name": "plant_3",
+          "rect": [
+            5.9,
+            8.05,
+            0.4,
+            0.4
+          ],
+          "h": 1.4,
+          "material": "plant"
+        },
+        {
+          "name": "entry_step_low",
+          "rect": [
+            9.3,
+            -1.0,
+            3.0,
+            0.5
+          ],
+          "z": -0.46,
+          "h": 0.15,
+          "material": "marble_white"
+        },
+        {
+          "name": "entry_step_high",
+          "rect": [
+            9.3,
+            -0.5,
+            3.0,
+            0.5
+          ],
+          "z": -0.46,
+          "h": 0.3,
+          "material": "marble_white"
+        },
+        {
+          "name": "tv_wall",
+          "rect": [
+            8.7,
+            2.0,
+            0.04,
+            1.5
+          ],
+          "h": 2.9,
+          "material": "marble_white"
+        },
+        {
+          "name": "tv_console",
+          "rect": [
+            8.74,
+            2.05,
+            0.4,
+            1.4
+          ],
+          "z": 0.3,
+          "h": 0.3,
+          "material": "wood_walnut",
+          "label": "Kệ TV"
+        },
+        {
+          "name": "tv_screen",
+          "rect": [
+            8.74,
+            2.15,
+            0.04,
+            1.25
+          ],
+          "z": 1.0,
+          "h": 0.72,
+          "material": "tv_black"
+        },
+        {
+          "name": "headboard1",
+          "rect": [
+            0.1,
+            2.9,
+            0.06,
+            2.4
+          ],
+          "h": 1.3,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "headboard2",
+          "rect": [
+            8.44,
+            2.9,
+            0.06,
+            2.4
+          ],
+          "h": 1.3,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "stone_accent",
+          "rect": [
+            12.0,
+            -0.14,
+            1.2,
+            0.04
+          ],
+          "z": -0.45,
+          "h": 3.65,
+          "material": "stone_split"
+        },
+        {
+          "name": "sofa_long",
+          "label": "Sofa chữ L",
+          "rect": [
+            12.15,
+            1.45,
+            0.85,
+            2.0
+          ],
+          "h": 0.42,
+          "material": "leather_champagne",
+          "sub": "2.0 × 0.85 m"
+        },
+        {
+          "name": "sofa_long_back",
+          "rect": [
+            12.8,
+            1.45,
+            0.2,
+            2.0
+          ],
+          "h": 0.8,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "sofa_chaise",
+          "rect": [
+            11.0,
+            3.45,
+            1.15,
+            0.85
+          ],
+          "h": 0.42,
+          "material": "leather_champagne",
+          "label": null
+        },
+        {
+          "name": "sofa_chaise_back",
+          "rect": [
+            11.0,
+            4.12,
+            1.15,
+            0.18
+          ],
+          "h": 0.65,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "coffee_table",
+          "rect": [
+            10.95,
+            1.85,
+            0.8,
+            1.2
+          ],
+          "h": 0.38,
+          "material": "marble_white"
+        },
+        {
+          "name": "kitchen_back",
+          "label": "Bếp",
+          "rect": [
+            10.0,
+            7.8,
+            3.0,
+            0.6
+          ],
+          "h": 0.9,
+          "material": "cabinet_white",
+          "sub": "3.0 × 0.6 m"
+        },
+        {
+          "name": "kitchen_side",
+          "rect": [
+            12.4,
+            6.6,
+            0.6,
+            1.2
+          ],
+          "h": 0.9,
+          "material": "cabinet_white",
+          "label": "Chậu rửa",
+          "sub": "1.2 × 0.6 m"
+        },
+        {
+          "name": "kitchen_peninsula",
+          "label": "Bệ bếp + tủ rượu",
+          "sub": "2.0 × 0.6 m",
+          "rect": [
+            11.0,
+            4.8,
+            2.0,
+            0.6
+          ],
+          "h": 0.9,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "glass_rack",
+          "rect": [
+            11.05,
+            4.88,
+            1.9,
+            0.44
+          ],
+          "z": 2.0,
+          "h": 0.3,
+          "material": "wood_walnut",
+          "plan": false
+        },
+        {
+          "name": "glass_rack_rod1",
+          "rect": [
+            11.15,
+            5.08,
+            0.03,
+            0.03
+          ],
+          "z": 2.3,
+          "h": 0.9,
+          "material": "wood_walnut",
+          "plan": false
+        },
+        {
+          "name": "glass_rack_rod2",
+          "rect": [
+            12.82,
+            5.08,
+            0.03,
+            0.03
+          ],
+          "z": 2.3,
+          "h": 0.9,
+          "material": "wood_walnut",
+          "plan": false
+        },
+        {
+          "name": "fridge",
+          "label": "Tủ lạnh",
+          "sub": "0.7 × 0.7",
+          "rect": [
+            12.3,
+            5.9,
+            0.7,
+            0.7
+          ],
+          "h": 1.8,
+          "material": "metal_light"
+        },
+        {
+          "name": "dining_table",
+          "label": "Bàn ăn",
+          "sub": "1.6 × 0.8 m · 8 chỗ",
+          "rect": [
+            9.25,
+            5.95,
+            1.6,
+            0.8
+          ],
+          "h": 0.75,
+          "material": "wood_walnut"
+        },
+        {
+          "name": "dining_chair1",
+          "rect": [
+            9.3,
+            5.45,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "dining_chair2",
+          "rect": [
+            9.825,
+            5.45,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "dining_chair3",
+          "rect": [
+            10.35,
+            5.45,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "dining_chair4",
+          "rect": [
+            9.3,
+            6.8,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "dining_chair5",
+          "rect": [
+            9.825,
+            6.8,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "dining_chair6",
+          "rect": [
+            10.35,
+            6.8,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "dining_chair7",
+          "rect": [
+            8.75,
+            6.125,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "dining_chair8",
+          "rect": [
+            10.9,
+            6.125,
+            0.45,
+            0.45
+          ],
+          "h": 0.45,
+          "material": "leather_champagne"
+        },
+        {
+          "name": "corner_cabinet",
+          "label": "Tủ gỗ",
+          "sub": "0.85×0.85",
+          "rect": [
+            12.15,
+            3.45,
+            0.85,
+            0.85
+          ],
+          "h": 0.65,
+          "material": "wood_walnut"
+        }
+      ],
+      "slab_material": "stone_split"
+    }
+  ],
+  "roof": {
+    "kind": "hip",
+    "pitch_deg": 25,
+    "material": "roof_tile",
+    "fascia_material": "paint_ivory",
+    "parts": [
+      {
+        "footprint": [
+          0,
+          0,
+          8.6,
+          7.0
+        ],
+        "overhang": {
+          "front": 0.9,
+          "left": 0.9,
+          "back": 0.3,
+          "right": 1.4
+        }
+      },
+      {
+        "footprint": [
+          8.6,
+          0,
+          4.5,
+          8.5
+        ],
+        "overhang": {
+          "front": 0.9,
+          "right": 0.9,
+          "back": 0.6,
+          "left": 0.3
+        }
+      }
+    ]
+  },
+  "site": {
+    "street": false,
+    "ground_material": "gravel",
+    "context": [
+      {
+        "id": "yard",
+        "name": "Sân trống",
+        "note": "để trống",
+        "rect": [
+          -3.9,
+          0.0,
+          3.4,
+          8.5
+        ],
+        "h": 0,
+        "material": "grass"
+      },
+      {
+        "id": "ancestor",
+        "name": "Nhà thờ (hiện có)",
+        "note": "không thuộc phạm vi thiết kế",
+        "rect": [
+          -3.9,
+          -4.8,
+          3.4,
+          4.3
+        ],
+        "h": 3.2,
+        "roof": "hip",
+        "material": "plaster_neighbor"
+      }
+    ]
+  },
+  "render": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "sun": {
+      "azimuth": 0,
+      "elevation": 70
+    },
+    "exposure": -0.6
+  },
+  "cameras": [
+    {
+      "id": "v00-exterior",
+      "lens": 28,
+      "from": [
+        17.5,
+        -8.0,
+        1.7
+      ],
+      "to": [
+        8.0,
+        3.5,
+        2.0
+      ],
+      "shot": "Mặt tiền 3/4: mái ngói xanh than, tường trắng ngà, chân đá chẻ"
+    },
+    {
+      "id": "v01-living",
+      "lens": 20,
+      "from": [
+        9.2,
+        0.6,
+        2.0
+      ],
+      "to": [
+        12.9,
+        3.4,
+        1.65
+      ],
+      "shot": "Phòng khách: sofa sát dãy cửa sổ kính chia ô"
+    },
+    {
+      "id": "v02-corridor",
+      "lens": 18,
+      "from": [
+        12.9,
+        7.45,
+        2.05
+      ],
+      "to": [
+        0,
+        7.9,
+        1.65
+      ],
+      "shot": "Hành lang vườn lộ thiên, nắng từ trời rọi xuống rồi vào phòng ngủ qua vách kính"
+    },
+    {
+      "id": "v03-bedroom",
+      "lens": 18,
+      "from": [
+        1.0,
+        2.4,
+        2.0
+      ],
+      "to": [
+        1.4,
+        7.0,
+        1.55
+      ],
+      "shot": "Phòng ngủ 1: vách kính full tường ra hành lang vườn, bàn làm việc sát kính"
+    },
+    {
+      "id": "v04-passage",
+      "lens": 20,
+      "from": [
+        9.8,
+        1.0,
+        2.0
+      ],
+      "to": [
+        0,
+        1.0,
+        1.75
+      ],
+      "shot": "Lối đi nội bộ từ phòng khách vào hai phòng ngủ"
+    },
+    {
+      "id": "v05-tv-dining",
+      "lens": 18,
+      "from": [
+        12.05,
+        2.6,
+        2.0
+      ],
+      "to": [
+        8.7,
+        3.0,
+        1.75
+      ],
+      "shot": "Tường TV marble + lam gỗ óc chó, vách lam ngăn khu ăn"
+    },
+    {
+      "id": "s01-facade",
+      "lens": 28,
+      "from": [
+        17.0,
+        -9.0,
+        1.7
+      ],
+      "to": [
+        8.0,
+        3.5,
+        2.0
+      ],
+      "end": {
+        "from": [
+          15.6,
+          -7.3,
+          1.7
+        ],
+        "to": [
+          7.8,
+          3.5,
+          2.0
+        ]
+      },
+      "shot": "Tiến chậm về phía mặt tiền"
+    },
+    {
+      "id": "s02-entry",
+      "lens": 24,
+      "from": [
+        10.2,
+        -2.8,
+        2.0
+      ],
+      "to": [
+        10.4,
+        4.0,
+        1.9
+      ],
+      "end": {
+        "from": [
+          10.2,
+          -1.2,
+          2.0
+        ],
+        "to": [
+          10.4,
+          4.0,
+          1.9
+        ]
+      },
+      "shot": "Đi lên tam cấp tới cửa kính chính"
+    },
+    {
+      "id": "s03-living",
+      "lens": 20,
+      "from": [
+        9.4,
+        0.6,
+        2.0
+      ],
+      "to": [
+        12.8,
+        3.4,
+        1.5
+      ],
+      "end": {
+        "from": [
+          10.2,
+          1.0,
+          2.0
+        ],
+        "to": [
+          12.8,
+          3.6,
+          1.5
+        ]
+      },
+      "shot": "Vào phòng khách: sofa chữ L và dãy cửa sổ"
+    },
+    {
+      "id": "s04-tv-dining",
+      "lens": 20,
+      "from": [
+        12.3,
+        1.0,
+        2.0
+      ],
+      "to": [
+        8.7,
+        3.6,
+        1.6
+      ],
+      "end": {
+        "from": [
+          11.7,
+          1.6,
+          2.0
+        ],
+        "to": [
+          8.7,
+          4.4,
+          1.6
+        ]
+      },
+      "shot": "Từ sofa nhìn tường TV, khu ăn 8 người phía sau"
+    },
+    {
+      "id": "s05-passage",
+      "lens": 20,
+      "from": [
+        9.4,
+        1.0,
+        2.0
+      ],
+      "to": [
+        0,
+        1.0,
+        1.85
+      ],
+      "end": {
+        "from": [
+          7.6,
+          1.0,
+          2.0
+        ],
+        "to": [
+          0,
+          1.0,
+          1.85
+        ]
+      },
+      "shot": "Đi dọc lối đi nội bộ, vách kính bên trái"
+    },
+    {
+      "id": "s06-bedroom",
+      "lens": 20,
+      "from": [
+        2.8,
+        2.4,
+        2.0
+      ],
+      "to": [
+        1.2,
+        7.0,
+        1.6
+      ],
+      "end": {
+        "from": [
+          2.5,
+          3.4,
+          2.0
+        ],
+        "to": [
+          1.0,
+          7.0,
+          1.6
+        ]
+      },
+      "shot": "Vào phòng ngủ 1, nhìn ra vách kính hành lang vườn"
+    },
+    {
+      "id": "s07-corridor",
+      "lens": 20,
+      "from": [
+        8.3,
+        7.45,
+        2.0
+      ],
+      "to": [
+        0,
+        7.6,
+        1.6
+      ],
+      "end": {
+        "from": [
+          6.0,
+          7.45,
+          2.0
+        ],
+        "to": [
+          0,
+          7.6,
+          1.6
+        ]
+      },
+      "shot": "Đi dọc hành lang vườn lộ thiên, nắng từ trời"
+    },
+    {
+      "id": "s08-aerial",
+      "lens": 28,
+      "from": [
+        20.0,
+        -10.0,
+        12.0
+      ],
+      "to": [
+        6.5,
+        4.2,
+        1.5
+      ],
+      "end": {
+        "from": [
+          22.5,
+          -5.5,
+          12.0
+        ],
+        "to": [
+          6.5,
+          4.2,
+          1.5
+        ]
+      },
+      "shot": "Quay vòng toàn cảnh từ trên cao"
+    }
+  ]
+}
