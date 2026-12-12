@@ -57,3 +57,4 @@ Trạng thái: chưa làm · đang làm · chờ chủ nhà · đã duyệt · �
 - 2026-12-12 — Thêm góc s11-sink-window (từ cửa hành lang vườn nhìn vào cửa sổ chậu rửa), ảnh Gemini Pro 2720×1530; bộ ảnh cuối còn 13 ảnh. Phóng to ảnh trên trang có nút ←/→, phím mũi tên và vuốt để duyệt hết (hành trình, khối 3D).
 - 2026-12-12 — Tách hai trang riêng dùng chung một link: `index.html` (tự chọn) → `m.html` (app điện thoại 5 tab, thiết kế bởi Claude Design) hoặc `desktop.html`. Thêm PWA (manifest, service worker, icon). Đồng bộ font: số dạng lining (hết lỗi "1" giống "I"), dùng đủ độ đậm 500/600/700, một quy tắc chữ cho cả hai trang.
 - 2026-12-12 — Showcase lên GitHub Pages (repo ryannguyen95/nha-tam-dan, https://ryannguyen95.github.io/nha-tam-dan/), PWA cài độc lập, deploy tự động bằng `deploy_pages.sh`.
+- 2026-12-12 — GitHub Pages is the final and only delivery link; claude.ai artifact retired, no longer maintained (user decision)

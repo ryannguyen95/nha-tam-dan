@@ -219,13 +219,8 @@ inside this design (same classes), never a redesign. New views appear automatica
   To change the mobile design, prompt Claude Design in the same chat (Chrome), download the new `Mobile.dc.html` and port it
   to `templates/mobile.html` (it is the proprietary `<x-dc>` format, so it must be translated to plain HTML/JS).
 - PWA: `manifest.webmanifest`, `sw.js` (offline cache, version rewritten each build), `icons/` (made by `build_showcase.py`).
-  Caveat: inside the claude.ai artifact the page runs in a sandboxed frame, so "install" there only adds a shortcut to the
-  artifact page. A true standalone install needs the folder `$V/10-showcase/` served from its own HTTPS origin (any static host);
-  do not host it elsewhere without the client's OK.
-
-- **Artifact (one link, keep editing it):** https://claude.ai/artifact/QZ6wfntZqdhPsHtQHWVTXE
-  (slug `bebda6ed-2491-429e-90e5-2030d87410f1`). The artifact is public: every republish passes
-  `shared_live: "public"` and `artifact_title` (the title `get_artifact` returns).
+  The final, only delivery link is GitHub Pages (section 9b). The old claude.ai artifact
+  (`bebda6ed-2491-429e-90e5-2030d87410f1`) is **retired since 2026-12-12**: do NOT republish or maintain it.
 - Sources: `$V/09-estimate/boq-data.js` (BOQ items: id, name, unit, quantity, `m` measured or
   `e` assumed, basis; quantities come from `house.json`: wall length × 3.2 m minus openings,
   floor areas per finish, roof surface = plan area / cos(pitch), door schedule, props) and
@@ -235,12 +230,10 @@ inside this design (same classes), never a redesign. New views appear automatica
   python3 $S/build_showcase.py --version $V        # writes $V/10-showcase/index.html + img/
   ```
   then check it with Playwright (desktop.html at 1280 px, m.html with a 390×844 mobile+touch context, and that index.html redirects both ways; no console errors, no horizontal scroll;
-  scroll to top before a full-page shot because the header is sticky), then publish **every file**
-  of `$V/10-showcase/` with `publish_files` to the SAME slug (`base_version` from `get_artifact`).
-  Never create a new artifact.
+  scroll to top before a full-page shot because the header is sticky), then deploy with section 9b. Never publish this site as a claude.ai artifact.
 - Keep every BOQ item `id` stable: prices the client typed are saved in their browser by id
   (localStorage key `nhatamdan-boq-v1`).
-- After a design change, update `boq-data.js` quantities, rebuild, republish, and note the version
+- After a design change, update `boq-data.js` quantities, rebuild, deploy (9b), and note the version
   in `output/STATUS.md`. Group H (piling, yard, fence, utilities hookup, fees) stays at quantity 0
   until the client asks for it.
 - The plan image is cropped from `plan-F1.png` (drawing only); door and furniture tables are HTML. Camera dots are
@@ -258,7 +251,7 @@ PWA installs as a standalone app (no header), with offline cache. `.github/workf
 1. Regenerate and approve as usual, update `output/STATUS.md` (`Version hiện tại`).
 2. `bash $S/deploy_pages.sh "<English commit message>"`: rebuilds the showcase, commits all changes, pushes, waits for the
    workflow, prints the URL. It switches `gh` to `ryannguyen95` (Rynex rule) and restores the previous account. Commit messages
-   are English, no AI co-author line. Then also republish the claude.ai artifact (section 9) so both links stay in sync.
+   are English, no AI co-author line. GitHub Pages is the only link to give the client; do not republish any claude.ai artifact.
 Do not deploy before the client approved the change. The first deploy of a brand-new project needs `gh repo create`, then
 `gh api -X POST repos/<owner>/<repo>/pages -f build_type=workflow`.
 
