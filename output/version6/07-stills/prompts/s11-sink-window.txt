@@ -1,0 +1,35 @@
+Image 1 is an accurate 3D blockout of a real house design. Keep its camera angle, walls, openings and furniture positions EXACTLY. The boxes are placeholders: redesign each one as real, detailed furniture. Do not copy box shapes. Image 2 (output/version6/07-stills/refs/tone.png) is the colour and mood reference of the whole house. Image 3 (output/version6/07-stills/s04b-kitchen-dining.png) is an already approved render of this SAME house. Every item, material and finish that appears in both images must look identical (same sofa, same cabinets, same floor, same lighting and colour grade). Do not copy its camera angle.
+
+Camera stands just inside the living-kitchen room, at the glass door that leads to the open-air garden corridor (the door is behind the camera and not visible), and looks east across the back of the kitchen toward the sink window in the end wall. The room is 4.5 m wide × 8.5 m long, ceiling 3.2 m. Eye height 1.9 m, lens 20 mm (wide).
+In frame, left to right (keep every one, same place, same size):
+- upper wall cabinets above the cooktop run along the back wall, handleless, 0.35 m deep, from 1.5 m to 2.4 m above the floor, with an integrated range hood, 3.00 × 0.35 m, 0.90 m high, bottom edge 1.5 m above the floor; centre-left, foreground. Finish: glossy warm ivory handleless doors with a hidden warm LED strip underneath
+- kitchen base cabinets with worktop and cooktop along the back wall, 0.9 m high (upper wall cabinets hang above them; no floor-to-ceiling tall cabinets), 3.00 × 0.60 m, 0.90 m high; centre-left, middle. Finish: matte charcoal grey handleless fronts, grey-veined marble worktop and backsplash, black induction cooktop
+- kitchen base cabinet with the sink, under the window, 1.20 × 0.60 m, 0.90 m high; centre, middle. Finish: same matte charcoal grey fronts and grey marble worktop, black undermount sink, matte black tap
+- refrigerator, 0.70 × 0.70 m, 1.80 m high; centre-right, middle. Finish: built-in look, matte black glass doors, flush with the cabinets
+- 3 × dining chair, 0.45 × 0.45 m, 0.45 m high; right, foreground. Finish: cream fabric seat and back, slim walnut legs
+- kitchen peninsula / wine bar counter, 2.00 × 0.60 m, 0.90 m high; right, middle. Finish: dark walnut base with a grey-veined marble top
+- open wooden wine-glass rack hung from the ceiling, wine glasses hanging under it (not a range hood), 1.90 × 0.44 m, 0.30 m high, bottom edge 2 m above the floor; right, middle. Finish: dark walnut frame, rows of clear wine glasses hanging upside down
+- low wooden corner cabinet in the sofa corner, 0.85 × 0.85 m, 0.65 m high; right, middle. Finish: dark walnut, with a brushed brass table lamp with a white shade on top
+- dining table for 8, 1.60 × 0.80 m, 0.75 m high; right, foreground. Finish: dark walnut table with rounded corners
+- L-shaped sofa, short side, 1.15 × 0.85 m, 0.42 m high; right, middle. Finish: same cream channel-tufted fabric as the long side (one continuous L-shaped sofa)
+- L-shaped sofa, long side (back against the windows), 2.00 × 0.85 m, 0.42 m high; right, middle. Finish: channel-tufted cream fabric sofa, low walnut plinth, cognac and houndstooth cushions
+Openings in frame (exact count, size and what is behind each):
+- window, 1.5 m wide × 1.45 m tall, sill 1 m above the floor (not floor-to-ceiling), 2 glass panes side by side, slim black frame; centre, background; in the FAR end wall, facing the camera, directly above the sink base cabinet. Behind it: OUTSIDE (garden / yard, ground level, daylight).
+- window, 1.2 m wide × 2.4 m tall, sill 0.45 m above the floor, black frame divided into a 2 × 3 grid; far right edge, background; in the RIGHT side wall (the front wall of the house), seen at a steep angle. Behind it: the front garden.
+Exactly 2 windows in this view: do not add, remove, merge or resize any. There is NO door in the far wall.
+Layout from left to right: the long back-wall kitchen run (upper cabinets with range hood, base cabinets with cooktop) on the left, running away from the camera; the sink base cabinet and window at the far end, centre; the refrigerator right of the sink window, flush with the cabinets; on the right the walnut wine-bar peninsula with the wine-glass rack hanging above it, and the dining chairs and dining table in the right foreground. The sofa and TV wall are NOT in this view: do not draw a TV, a TV console or a sofa in the centre. Keep the floor clear and the same marble-look tiles as the approved render.
+
+Design language of the whole house (identical in every view):
+- Floors in the living room, kitchen, dining and hallway: large-format light grey marble-look porcelain tiles (120 × 60 cm) with soft white veining, satin finish. Bedrooms: wide-plank warm oak wood floor.
+- Walls: warm ivory white paint. Feature walls: glossy large-format ivory porcelain slabs with fine grey veining.
+- Accent: dark walnut vertical wood slat panels (narrow battens), used on the TV wall sides and behind the bed headboards.
+- Ceiling: flat white with a recessed perimeter tray and hidden warm LED cove light (3000 K), plus a few slim black recessed downlights. No chandeliers.
+- Every window and glass door has two curtain layers on a hidden ceiling track: charcoal grey linen drapes and white sheer curtains, pulled open to the sides.
+- Window and door frames: slim matte black aluminium.
+- Upholstery: cream / warm beige fabric; cushions in cognac-brown velvet and one black-and-white houndstooth.
+- Loose wood furniture: dark walnut with soft rounded edges. Stone tops: grey-veined marble.
+- Metal accents: matte black and a little brushed brass (wall sconces, handles, lamp bases).
+- Rugs: low-pile grey-beige striped rug. Art: large abstract canvases in gold, beige and black.
+- Mood: calm modern luxury, warm white light mixed with soft daylight from the windows, Vietnamese tropical townhouse, real-estate interior photography.
+
+You may freely design decor, plants, art and small objects, as long as the layout, counts, sizes and finishes above stay true. Photorealistic interior design photography, 16:9, same framing as Image 1. No people, no text, no watermark.
