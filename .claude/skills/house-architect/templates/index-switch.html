@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>__TITLE__ — Hồ sơ thiết kế</title>
+<meta name="theme-color" content="#F4EFE6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nhà Tam Dân">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<style>body{margin:0;background:#F4EFE6;color:#1D1A16;font:16px/1.5 system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}a{color:#6B4429}</style>
+</head>
+<body>
+<!-- One link, two pages: this loader sends phones to m.html and everything else to desktop.html.
+     Override with the hash: #mobile / #desktop (the choice is remembered). -->
+<p id="msg">Đang mở hồ sơ…<br><a href="desktop.html">Bản máy tính</a> · <a href="m.html">Bản điện thoại</a></p>
+<script>
+(function(){
+  var h=location.hash,pref=null;
+  try{pref=localStorage.getItem('nhatamdan-view')}catch(e){}
+  var force=/^#(mobile|m)$/.test(h)?'m':/^#(desktop|d)$/.test(h)?'d':null;
+  if(force){try{localStorage.setItem('nhatamdan-view',force)}catch(e){}}
+  var phone=Math.min(screen.width,screen.height)<=820&&(matchMedia('(pointer:coarse)').matches||innerWidth<=820)||innerWidth<=640;
+  var v=force||pref||(phone?'m':'d');
+  var to=(v==='m'?'m.html':'desktop.html');
+  try{location.replace(to)}catch(e){location.href=to}
+})();
+</script>
+</body>
+</html>

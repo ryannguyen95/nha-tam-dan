@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Nhà Tam Dân — Hồ sơ thiết kế</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.tam{--bg:#F4EFE6;--card:#FBF8F2;--ink:#1D1A16;--mute:#5E5A52;--line:#DDD3C2;--acc:#6B4429;--red:#C42B18;--ok:#2F6B4A;--warn:#8A5A12;background:var(--bg);color:var(--ink);font:15px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+.tam *{box-sizing:border-box}
+.tam a{color:inherit}
+.tam h1,.tam h2,.tam h3{font-family:"Cormorant Garamond",serif;font-weight:500;margin:0;color:var(--ink)}
+.tam img{display:block;max-width:100%}
+.tam button{font:inherit;cursor:pointer;color:inherit}
+.tam a:focus-visible,.tam button:focus-visible,.tam input:focus-visible,.tam textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tam .wrap{max-width:1200px;margin:0 auto;padding:0 56px}
+.tam .eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.tam .lead{margin:10px 0 0;color:var(--mute);max-width:640px}
+.tam .sec{padding-top:88px}
+.tam .sec h2{font-size:clamp(34px,5vw,52px);line-height:1.05;margin-top:8px}
+
+/* header */
+.tam .top{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tam .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
+.tam .logo{font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600;text-decoration:none;white-space:nowrap}
+.tam .nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tam .nav::-webkit-scrollbar{display:none}
+.tam .nav a{padding:9px 14px;border-radius:99px;text-decoration:none;font-size:14px;color:var(--mute);white-space:nowrap}
+.tam .nav a:hover{background:#EBE3D5;color:var(--ink)}
+
+/* hero */
+.tam .hero{padding-top:64px}
+.tam .hero .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end}
+.tam .hero h1{grid-column:1 / 9;font-size:clamp(46px,7.2vw,92px);line-height:1;letter-spacing:-.01em;margin-top:14px}
+.tam .hero .tag{grid-column:1 / -1}
+.tam .hero p{grid-column:9 / 13;margin:0 0 8px;color:var(--mute)}
+.tam .hero-img{margin-top:36px}
+.tam .hero-img img{width:100%;height:clamp(240px,44vw,580px);object-fit:cover;border-radius:6px}
+.tam .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px;border-top:1px solid var(--line)}
+.tam .stat{padding:18px 16px 4px 0}
+.tam .stat b{display:block;font-family:"Cormorant Garamond",serif;font-size:38px;font-weight:500;line-height:1.1}
+.tam .stat span{font-size:13px;color:var(--mute)}
+
+/* walkthrough */
+.tam .walk{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;margin-top:32px}
+.tam .frame{position:relative;aspect-ratio:16/10;background:#E6DDCD;border-radius:6px;overflow:hidden}
+.tam .frame .im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tam .badge{position:absolute;left:16px;top:16px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:500;padding:4px 14px;border-radius:99px}
+.tam .tagl{position:absolute;top:16px;background:rgba(29,26,22,.78);color:#F4EFE6;font-size:12px;padding:4px 12px;border-radius:99px}
+.tam .hnd{position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.tam .hnd span{position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.tam .rng{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tam .tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:14px}
+.tam .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:3px;background:var(--card)}
+.tam .seg button{border:0;background:none;padding:8px 14px;border-radius:99px;font-size:13px;color:var(--mute);min-height:40px}
+.tam .seg button.on{background:var(--ink);color:var(--bg)}
+.tam .acts{display:flex;gap:8px;align-items:center}
+.tam .circ{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:none;font-size:18px;line-height:1}
+.tam .circ:hover{background:var(--ink);color:var(--bg)}
+.tam .pill{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:0 16px;min-height:44px;font-size:13px}
+.tam .pill:hover{border-color:var(--ink)}
+.tam .side{display:flex;flex-direction:column;gap:14px}
+.tam .side h3{font-size:40px;line-height:1.05}
+.tam .side p{margin:0;color:var(--mute)}
+.tam .mini{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:6px;aspect-ratio:1200 / 880}
+.tam .mini img{position:absolute;width:152.9%;max-width:none;left:-40%;top:-23.86%}
+.tam .dot{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(196,43,24,.25);transition:left .5s,top .5s}
+.tam .minicap{font-size:12px;color:var(--mute);margin-top:-6px}
+.tam .thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 12px;margin-top:32px}
+.tam .th{border:0;background:none;padding:0;text-align:left}
+.tam .th img{width:100%;aspect-ratio:3 / 2;object-fit:cover;border-radius:4px;opacity:.62}
+.tam .th span{display:block;padding-top:6px;font-size:12px;color:var(--mute);line-height:1.35}
+.tam .th.on img{opacity:1;outline:2px solid var(--acc);outline-offset:2px}
+.tam .th.on span{color:var(--ink);font-weight:600}
+
+/* plan */
+.tam .planbox{position:relative;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:28px}
+.tam .planbox img{width:100%}
+.tam .planbox .pill{position:absolute;right:14px;bottom:14px}
+.tam .sub{font-size:26px;margin:44px 0 14px}
+.tam .tb{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.tam .tr{display:grid;gap:6px 14px;padding:11px 18px;border-bottom:1px solid #EEE6D8;align-items:center;font-size:14px}
+.tam .tr:last-child{border-bottom:0}
+.tam .tr.h{background:#EBE3D5;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.tam .c-room{grid-template-columns:1.6fr 1fr 1fr 1.2fr}
+.tam .c-door{grid-template-columns:56px 1fr 1fr 70px 70px 2fr}
+.tam .c-prop{grid-template-columns:2fr 50px 1.5fr 80px 2fr}
+.tam .c-ver{grid-template-columns:90px 110px 1fr}
+.tam .code{display:inline-block;min-width:38px;text-align:center;font-weight:600;color:var(--red);border:1.5px solid #E3A9A2;border-radius:6px;padding:0 6px;font-size:13px}
+
+/* 3d */
+.tam .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.tam .fig{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.tam .fig img{width:100%;aspect-ratio:16 / 10;object-fit:cover;background:#E6DDCD}
+.tam .fig figcaption{padding:12px 16px 14px}
+.tam .fig b{display:block}
+.tam .fig span{font-size:13px;color:var(--mute)}
+
+/* ho so */
+.tam .sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.tam .sg{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.tam .sg small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.tam .sg b{display:block;font-size:19px;line-height:1.3;margin-top:2px}
+.tam .sg span{font-size:12.5px;color:var(--mute)}
+.tam .idea{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,3vw,30px);line-height:1.3;max-width:860px;margin:28px 0 0}
+.tam .acc{margin-top:14px;border:1px solid var(--line);border-radius:8px;background:var(--card);overflow:hidden}
+.tam .acc>button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;border:0;background:none;padding:16px 18px;text-align:left;font-weight:600;min-height:56px}
+.tam .acc .pm{font-size:22px;line-height:1;color:var(--acc)}
+.tam .acc .in{padding:0 14px 16px}
+.tam .sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tam .sw div{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;font-size:13px}
+.tam .sw i{display:block;height:48px}
+.tam .sw span{display:block;padding:7px 10px;line-height:1.3}
+.tam .sw small{display:block;color:var(--mute)}
+.tam .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.tam .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+.tam .card h3{font-size:26px;margin-bottom:6px}
+.tam .card ul{margin:0;padding-left:18px}
+.tam .card li{margin:6px 0;font-size:14px}
+
+/* boq */
+.tam .sum{position:sticky;top:68px;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);margin-top:24px}
+.tam .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tam .kc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:0}
+.tam .kc small{display:block;color:var(--mute);font-size:12px}
+.tam .kc b{display:block;font-size:19px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.tam .kc.big{background:var(--ink);border-color:var(--ink);color:#F4EFE6}
+.tam .kc.big small,.tam .kc.big .s2{color:#D9CDBA}
+.tam .kc.big b{font-size:22px}
+.tam .s2{font-size:12px;color:var(--mute)}
+.tam .btools{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:14px 0}
+.tam .btools button{border:1px solid var(--line);background:var(--card);padding:0 14px;min-height:40px;border-radius:99px;font-size:13px}
+.tam .btools button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.tam .btools label{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mute)}
+.tam .prog{flex:1;min-width:140px;height:8px;background:var(--line);border-radius:6px;overflow:hidden}
+.tam .prog i{display:block;height:100%;background:var(--ok)}
+.tam .pt{font-size:12.5px;color:var(--mute);white-space:nowrap}
+.tam textarea.out{width:100%;height:120px;font:12px monospace;margin-bottom:10px}
+.tam .grp{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:12px 0;overflow:hidden}
+.tam .gh{width:100%;display:flex;justify-content:space-between;gap:12px;align-items:center;border:0;background:#EBE3D5;padding:12px 16px;text-align:left;font-weight:600;font-size:14.5px;min-height:48px}
+.tam .hd,.tam .row{display:grid;grid-template-columns:28px minmax(0,1fr) 62px 96px 150px 150px;gap:8px;align-items:center;padding:8px 16px}
+.tam .hd{font-size:12px;color:var(--mute);border-bottom:1px solid var(--line)}
+.tam .row{border-bottom:1px solid #EEE6D8}
+.tam .row:last-child{border-bottom:0}
+.tam .row.off{opacity:.45}
+.tam .nm{font-weight:600}
+.tam .bs{font-size:12px;color:var(--mute)}
+.tam .bd{display:inline-block;font-size:11px;font-weight:600;padding:0 8px;border-radius:99px;margin-left:8px}
+.tam .bd.m{background:#DCEBE1;color:#1F5A3A}
+.tam .bd.e{background:#F3E2C2;color:#7A4E0E}
+.tam .row input[type=text],.tam .row input[type=number],.tam .pcin{width:100%;font:inherit;text-align:right;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;font-variant-numeric:tabular-nums;min-height:40px}
+.tam .row input.price{background:#FFF8EA;border-color:#E2C99B}
+.tam .row input[type=checkbox]{width:20px;height:20px}
+.tam .u{color:var(--mute);font-size:13px;text-align:center}
+.tam .tot{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.tam .extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.tam .bar{display:grid;grid-template-columns:200px 1fr 150px;gap:10px;align-items:center;font-size:13px;margin:6px 0}
+.tam .bar .b{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.tam .bar .b i{display:block;height:100%;background:var(--acc)}
+.tam .bar .v{text-align:right;font-variant-numeric:tabular-nums}
+.tam .note{font-size:13px;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:14px 18px;margin-top:20px}
+.tam .note ul{margin:6px 0 0;padding-left:18px}
+.tam .note li{margin:4px 0}
+
+/* footer + lightbox */
+.tam .foot{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 56px;font-size:13px;color:var(--mute)}
+.tam .lb{position:fixed;inset:0;z-index:60;background:rgba(18,12,8,.96);display:flex;flex-direction:column}
+.tam .lb .bar2{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;color:#F4EFE6}
+.tam .lb .bar2 button{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;border-radius:99px;padding:0 18px;min-height:44px}
+.tam .lb .st{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;min-height:0}
+.tam .lb .st img{max-width:100%;max-height:100%;object-fit:contain}
+.tam .lb .st.w{align-items:flex-start;justify-content:flex-start}
+.tam .lb .st.w img{max-width:none;max-height:none;width:200%}
+
+/* tablet + mobile */
+@media (max-width:900px){
+ .tam .wrap{padding:0 20px}
+ .tam .top .wrap{flex-wrap:wrap;gap:0;min-height:0}
+ .tam .logo{height:52px;display:flex;align-items:center;font-size:26px}
+ .tam .nav{width:100%;padding-bottom:8px}
+ .tam .sec{padding-top:64px}
+ .tam .hero{padding-top:36px}
+ .tam .hero h1{grid-column:1 / -1}
+ .tam .hero p{grid-column:1 / -1}
+ .tam .hero-img{margin-top:24px}
+ .tam .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tam .stat b{font-size:30px}
+ .tam .walk{grid-template-columns:1fr;gap:20px;margin-top:24px}
+ .tam .frame{aspect-ratio:4 / 3}
+ .tam .side h3{font-size:34px}
+ .tam .thumbs{display:flex;overflow-x:auto;gap:12px;margin:24px -20px 0;padding:0 20px 8px;scroll-snap-type:x mandatory;scrollbar-width:none}
+ .tam .thumbs::-webkit-scrollbar{display:none}
+ .tam .th{flex:0 0 40%;scroll-snap-align:start}
+ .tam .gal{grid-template-columns:1fr}
+ .tam .sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tam .two{grid-template-columns:1fr}
+ .tam .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tam .kc.big{grid-column:1 / -1}
+ .tam .sum{position:static}
+ .tam .extra{grid-template-columns:1fr}
+ .tam .bar{grid-template-columns:110px 1fr 100px}
+ .tam .tr.h,.tam .hd{display:none}
+ .tam .c-room,.tam .c-door,.tam .c-prop,.tam .c-ver{grid-template-columns:1fr 1fr}
+ .tam .tr>[data-l]::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.03em}
+ .tam .tr>.f{grid-column:1 / -1}
+ .tam .row{grid-template-columns:28px 1fr 1fr;grid-template-areas:"c n n" ". q p" ". u t"}
+ .tam .row>.c{grid-area:c}
+ .tam .row>.n{grid-area:n}
+ .tam .row>.q{grid-area:q}
+ .tam .row>.p{grid-area:p}
+ .tam .row>.u{grid-area:u;text-align:left}
+ .tam .row>.tot{grid-area:t}
+ .tam .lb .st.w img{width:260%}
+}
+@media (max-width:520px){
+ .tam .th{flex-basis:62%}
+ .tam .tools{flex-direction:column;align-items:stretch}
+ .tam .seg{display:flex}
+ .tam .seg button{flex:1;padding:8px 6px}
+ .tam .acts{justify-content:space-between}
+}
+</style>
+</helmet>
+
+<div class="tam">
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#top">Nhà Tam Dân</a>
+      <nav class="nav" aria-label="Điều hướng">
+        <a href="#hanh-trinh">Hành trình</a>
+        <a href="#mat-bang">Mặt bằng</a>
+        <a href="#khoi-3d">Khối 3D</a>
+        <a href="#ho-so">Hồ sơ kỹ thuật</a>
+        <a href="#du-toan">Dự toán</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="grid">
+          <span class="eyebrow tag">Nhà Tam Dân · Hồ sơ thiết kế · version6</span>
+          <h1>Đi một vòng trong ngôi nhà một tầng</h1>
+          <p>Nhà một tầng 13,1 × 8,5 m: phòng khách và bếp mở, hai phòng ngủ có WC riêng, hành lang vườn đón nắng.</p>
+        </div>
+        <div class="hero-img"><img src="/_blob/4775ccd7f42419786e383f2a946f9ae8" alt="Mặt tiền Nhà Tam Dân, mái ngói xanh than, tường trắng ngà"></div>
+        <div class="stats">
+          <div class="stat"><b>111,4 m²</b><span>Diện tích xây dựng</span></div>
+          <div class="stat"><b>1 tầng</b><span>Cao 3,2 m, cốt nền +0,45</span></div>
+          <div class="stat"><b>2 ngủ · 2 WC</b><span>Mỗi phòng một WC riêng</span></div>
+          <div class="stat"><b>12 góc nhìn</b><span>Nội thất và ngoại thất</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="hanh-trinh">
+      <div class="wrap">
+        <span class="eyebrow">01 · Hành trình</span>
+        <h2>Từ cổng vào đến hành lang vườn</h2>
+        <p class="lead">Mười hai góc nhìn theo thứ tự đi trong nhà. Chấm đỏ trên mặt bằng là vị trí camera. Kéo thanh so sánh để thấy bản dựng 3D và ảnh hoàn chỉnh cùng một góc.</p>
+
+        <div class="walk">
+          <div>
+            <div class="frame">
+              <img class="im" src="{{ imgB }}" alt="" loading="lazy">
+              <img class="im" src="{{ imgA }}" alt="{{ sceneName }}" style="clip-path: {{ clip }}; -webkit-clip-path: {{ clip }}">
+              <span class="badge">{{ sceneNo }}</span>
+              <sc-if value="{{ isC }}" hint-placeholder-val="{{ false }}">
+                <span class="tagl" style="left:auto;right:16px">Bản dựng 3D</span>
+                <span class="tagl" style="left:16px;top:56px">Ảnh hoàn chỉnh</span>
+                <div class="hnd" style="left: {{ cmpLeft }}"><span>⇆</span></div>
+                <input class="rng" type="range" min="0" max="100" value="{{ cmp }}" onInput="{{ onCmp }}" aria-label="Kéo để so sánh ảnh hoàn chỉnh và bản dựng 3D">
+              </sc-if>
+            </div>
+            <div class="tools">
+              <div class="seg" role="group" aria-label="Kiểu xem">
+                <button class="{{ clsA }}" onClick="{{ setA }}">Ảnh hoàn chỉnh</button>
+                <button class="{{ clsB }}" onClick="{{ setB }}">Bản dựng 3D</button>
+                <button class="{{ clsC }}" onClick="{{ setC }}">So sánh</button>
+              </div>
+              <div class="acts">
+                <button class="pill" onClick="{{ openLb }}">Phóng to</button>
+                <button class="circ" aria-label="Cảnh trước" onClick="{{ prev }}">←</button>
+                <button class="circ" aria-label="Cảnh sau" onClick="{{ next }}">→</button>
+              </div>
+            </div>
+          </div>
+          <aside class="side">
+            <span class="eyebrow">Cảnh {{ sceneNo }}</span>
+            <h3>{{ sceneName }}</h3>
+            <p>{{ sceneNote }}</p>
+            <div class="mini" role="img" aria-label="Vị trí camera trên mặt bằng">
+              <img src="/_blob/d2a2dc9350853f9c4339eb654f1340a6" alt="">
+              <span class="dot" style="left: {{ dotLeft }}; top: {{ dotTop }}"></span>
+            </div>
+            <span class="minicap">Chấm đỏ: vị trí camera trên mặt bằng tầng trệt.</span>
+          </aside>
+        </div>
+
+        <div class="thumbs">
+          <sc-for list="{{ scenes }}" as="s" hint-placeholder-count="12">
+            <button class="th {{ s.cls }}" onClick="{{ s.pick }}"><img src="{{ s.img }}" alt="" loading="lazy"><span>{{ s.no }} · {{ s.name }}</span></button>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="mat-bang">
+      <div class="wrap">
+        <span class="eyebrow">02 · Mặt bằng</span>
+        <h2>Mặt bằng tầng trệt</h2>
+        <p class="lead">Nhà 13,1 × 8,5 m, cửa chính hướng Nam (giả định, chưa xác nhận). Mã cửa C và S trên bản vẽ tra trong bảng cửa ở phần Hồ sơ kỹ thuật.</p>
+        <div class="planbox">
+          <img src="/_blob/d2a2dc9350853f9c4339eb654f1340a6" alt="Mặt bằng tầng trệt Nhà Tam Dân" loading="lazy">
+          <button class="pill" onClick="{{ openPlan }}">Phóng to mặt bằng</button>
+        </div>
+        <h3 class="sub">Các phòng</h3>
+        <div class="tb">
+          <div class="tr h c-room"><span>Phòng</span><span>Kích thước</span><span>Diện tích</span><span>Sàn</span></div>
+          <sc-for list="{{ rooms }}" as="r" hint-placeholder-count="8">
+            <div class="tr c-room"><b class="f">{{ r.name }}</b><span data-l="Kích thước">{{ r.size }}</span><span data-l="Diện tích">{{ r.area }}</span><span data-l="Sàn">{{ r.floor }}</span></div>
+          </sc-for>
+          <div class="tr c-room"><b class="f">Tổng</b><span></span><b data-l="Diện tích">111,4 m²</b><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="khoi-3d">
+      <div class="wrap">
+        <span class="eyebrow">03 · Khối 3D</span>
+        <h2>Hình khối trước vật liệu</h2>
+        <p class="lead">Mô hình thô (đất sét) để duyệt hình khối, mái và mặt tiền trước khi làm vật liệu.</p>
+        <div class="gal">
+          <sc-for list="{{ massing }}" as="m" hint-placeholder-count="4">
+            <figure class="fig"><img src="{{ m.img }}" alt="{{ m.name }}" loading="lazy"><figcaption><b>{{ m.name }}</b><span>{{ m.note }}</span></figcaption></figure>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="ho-so">
+      <div class="wrap">
+        <span class="eyebrow">04 · Hồ sơ kỹ thuật</span>
+        <h2>Thông số và vật liệu</h2>
+        <div class="sgrid">
+          <sc-for list="{{ stats }}" as="s" hint-placeholder-count="8">
+            <div class="sg"><small>{{ s.k }}</small><b>{{ s.v }}</b><span>{{ s.n }}</span></div>
+          </sc-for>
+        </div>
+        <p class="idea">Một ngôi nhà một tầng thấp và tĩnh, tinh thần hiện đại ấm áp: phòng khách và bếp mở ngay lối vào, lối đi nội bộ yên tĩnh dẫn tới hai phòng ngủ có WC riêng, và một hành lang vườn lộ thiên phía sau để mọi phòng ngủ đều nhìn ra cây xanh và đón nắng. Mái 4 mái ngói tối với mái hiên sâu che nắng cho các mảng kính lớn.</p>
+
+        <div class="two">
+          <div class="card"><h3>Nội thất</h3><ul><sc-for list="{{ designIn }}" as="x" hint-placeholder-count="10"><li>{{ x }}</li></sc-for></ul></div>
+          <div class="card"><h3>Ngoại thất và kết cấu</h3><ul><sc-for list="{{ designOut }}" as="x" hint-placeholder-count="6"><li>{{ x }}</li></sc-for></ul></div>
+        </div>
+
+        <div class="acc">
+          <button aria-expanded="{{ openDoors }}" onClick="{{ togDoors }}"><span>Bảng cửa (16 ô cửa)</span><span class="pm">{{ pmDoors }}</span></button>
+          <sc-if value="{{ openDoors }}" hint-placeholder-val="{{ false }}">
+            <div class="in"><div class="tb">
+              <div class="tr h c-door"><span>Mã</span><span>Loại</span><span>Rộng × Cao</span><span>Bậu</span><span>Số ô</span><span>Nằm giữa</span></div>
+              <sc-for list="{{ doors }}" as="d" hint-placeholder-count="16">
+                <div class="tr c-door"><span><span class="code">{{ d.a }}</span></span><span data-l="Loại">{{ d.b }}</span><span data-l="Rộng × Cao">{{ d.c }}</span><span data-l="Bậu">{{ d.d }}</span><span data-l="Số ô">{{ d.e }}</span><span class="f" data-l="Nằm giữa">{{ d.f }}</span></div>
+              </sc-for>
+            </div></div>
+          </sc-if>
+        </div>
+
+        <div class="acc">
+          <button aria-expanded="{{ openProps }}" onClick="{{ togProps }}"><span>Bảng tủ và thiết bị</span><span class="pm">{{ pmProps }}</span></button>
+          <sc-if value="{{ openProps }}" hint-placeholder-val="{{ false }}">
+            <div class="in"><div class="tb">
+              <div class="tr h c-prop"><span>Hạng mục</span><span>SL</span><span>Dài × Sâu × Cao</span><span>Cách sàn</span><span>Phòng</span></div>
+              <sc-for list="{{ props }}" as="p" hint-placeholder-count="14">
+                <div class="tr c-prop"><b class="f">{{ p.a }}</b><span data-l="SL">{{ p.b }}</span><span data-l="Dài × Sâu × Cao">{{ p.c }}</span><span data-l="Cách sàn">{{ p.d }}</span><span class="f" data-l="Phòng">{{ p.e }}</span></div>
+              </sc-for>
+            </div></div>
+          </sc-if>
+        </div>
+
+        <div class="acc">
+          <button aria-expanded="{{ openMats }}" onClick="{{ togMats }}"><span>Vật liệu và màu sắc</span><span class="pm">{{ pmMats }}</span></button>
+          <sc-if value="{{ openMats }}" hint-placeholder-val="{{ false }}">
+            <div class="in"><div class="sw">
+              <sc-for list="{{ mats }}" as="m" hint-placeholder-count="16">
+                <div><i style="background: {{ m.c }}"></i><span>{{ m.n }}<small>{{ m.c }}</small></span></div>
+              </sc-for>
+            </div></div>
+          </sc-if>
+        </div>
+
+        <div class="acc">
+          <button aria-expanded="{{ openVers }}" onClick="{{ togVers }}"><span>Lịch sử phiên bản</span><span class="pm">{{ pmVers }}</span></button>
+          <sc-if value="{{ openVers }}" hint-placeholder-val="{{ false }}">
+            <div class="in"><div class="tb">
+              <sc-for list="{{ versions }}" as="v" hint-placeholder-count="6">
+                <div class="tr c-ver"><b>{{ v.a }}</b><span>{{ v.b }}</span><span class="f">{{ v.c }}</span></div>
+              </sc-for>
+            </div></div>
+          </sc-if>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="du-toan">
+      <div class="wrap">
+        <span class="eyebrow">05 · Dự toán</span>
+        <h2>Dự toán xây dựng</h2>
+        <p class="lead">Khối lượng đo từ mặt bằng (111,35 m² xây dựng, một tầng). Điền đơn giá vào các ô vàng; thành tiền, tổng từng nhóm và tổng cuối tự tính. Nhãn <b>đo</b> là số đo từ bản vẽ, nhãn <b>tạm tính</b> là ước lượng, bạn sửa được.</p>
+
+        <div class="sum"><div class="cards">
+          <div class="kc"><small>Chi phí trực tiếp</small><b>{{ sDirect }}</b></div>
+          <div class="kc"><small>Dự phòng + quản lý + VAT</small><b>{{ sAdd }}</b></div>
+          <div class="kc"><small>Bình quân trên m² xây dựng</small><b>{{ sM2 }}</b><div class="s2">111,35 m²</div></div>
+          <div class="kc big"><small>Tổng cuối cùng</small><b>{{ sTotal }}</b><div class="s2">{{ sWords }}</div></div>
+        </div></div>
+
+        <div class="btools">
+          <button onClick="{{ expandAll }}">Mở hết</button>
+          <button onClick="{{ collapseAll }}">Thu gọn hết</button>
+          <label><input type="checkbox" checked="{{ onlyEmpty }}" onChange="{{ togEmpty }}"> Chỉ hiện dòng chưa có giá</label>
+          <div class="prog"><i style="width: {{ progW }}"></i></div><span class="pt">{{ progT }}</span>
+          <button class="pri" onClick="{{ copyTable }}">{{ copyLabel }}</button>
+          <button onClick="{{ resetAll }}">{{ resetLabel }}</button>
+        </div>
+        <sc-if value="{{ showOut }}" hint-placeholder-val="{{ false }}">
+          <textarea class="out" readonly value="{{ outText }}" aria-label="Bảng dự toán dạng văn bản"></textarea>
+        </sc-if>
+
+        <sc-for list="{{ groups }}" as="g" hint-placeholder-count="8">
+          <div class="grp">
+            <button class="gh" aria-expanded="{{ g.open }}" onClick="{{ g.toggle }}"><span>{{ g.name }}</span><span>{{ g.totalStr }} đ</span></button>
+            <sc-if value="{{ g.open }}" hint-placeholder-val="{{ false }}">
+              <div>
+                <div class="hd"><span></span><span>Hạng mục</span><span style="text-align:center">Đơn vị</span><span style="text-align:right">Số lượng</span><span style="text-align:right">Đơn giá (đ)</span><span style="text-align:right">Thành tiền (đ)</span></div>
+                <sc-for list="{{ g.rows }}" as="r" hint-placeholder-count="6">
+                  <div class="row {{ r.cls }}">
+                    <span class="c"><input type="checkbox" checked="{{ r.on }}" onChange="{{ r.onChk }}" aria-label="Tính dòng này vào tổng"></span>
+                    <div class="n"><span class="nm">{{ r.name }}</span><span class="bd {{ r.kcls }}">{{ r.klabel }}</span><div class="bs">{{ r.note }}</div></div>
+                    <span class="u">{{ r.unit }}</span>
+                    <div class="q"><input type="number" step="any" min="0" value="{{ r.qtyStr }}" onInput="{{ r.onQty }}" aria-label="Số lượng"></div>
+                    <div class="p"><input class="price" type="text" inputmode="numeric" placeholder="nhập giá" value="{{ r.priceStr }}" onInput="{{ r.onPrice }}" aria-label="Đơn giá"></div>
+                    <div class="tot">{{ r.totStr }}</div>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+          </div>
+        </sc-for>
+
+        <div class="extra">
+          <div class="kc"><small>Dự phòng, hao hụt (%)</small><input class="pcin" type="number" step="any" value="{{ pcC }}" onInput="{{ onPcC }}" aria-label="Dự phòng phần trăm"></div>
+          <div class="kc"><small>Quản lý + lợi nhuận nhà thầu (%)</small><input class="pcin" type="number" step="any" value="{{ pcO }}" onInput="{{ onPcO }}" aria-label="Quản lý và lợi nhuận phần trăm"></div>
+          <div class="kc"><small>VAT (%)</small><input class="pcin" type="number" step="any" value="{{ pcV }}" onInput="{{ onPcV }}" aria-label="VAT phần trăm"></div>
+        </div>
+
+        <div>
+          <sc-for list="{{ bars }}" as="b" hint-placeholder-count="8">
+            <div class="bar"><span>{{ b.name }}</span><div class="b"><i style="width: {{ b.w }}"></i></div><span class="v">{{ b.label }}</span></div>
+          </sc-for>
+        </div>
+
+        <div class="note"><b>Cần biết khi điền giá</b>
+          <ul>
+            <li>Khối lượng lấy theo tim tường trên mặt bằng, cao tường 3,2 m, mái dốc 25°. Phần ghi tạm tính (cột, điểm điện, điều hòa, điểm nước, phụ kiện…) chưa có bản vẽ riêng nên bạn sửa lại theo nhà thầu.</li>
+            <li>Bỏ tích đầu dòng là loại dòng đó khỏi tổng (ví dụ TV hoặc điều hòa bạn tự mua).</li>
+            <li>Nhóm "Ngoài nhà và chi phí khác" để số lượng 0 vì chưa có trong bản thiết kế. Nhập số lượng nếu muốn tính.</li>
+            <li>Dự phòng, quản lý, VAT mặc định 5 / 0 / 0 %. Nếu đơn giá nhà thầu đã gồm lợi nhuận thì để 0.</li>
+            <li>Giá nhập được lưu trong trình duyệt này, không gửi đi đâu và không sang máy khác. Bấm "Sao chép bảng" để giữ một bản ngoài.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">Đây là bản minh hoạ thiết kế. Kết cấu, điện nước và giấy phép cần kiến trúc sư, kỹ sư có chứng chỉ thực hiện.<br>Phiên bản thiết kế hiện tại: version6</div>
+  </footer>
+
+  <sc-if value="{{ lbOn }}" hint-placeholder-val="{{ false }}">
+    <div class="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn">
+      <div class="bar2"><span>{{ lbCap }}</span><button onClick="{{ closeLb }}">Đóng ✕</button></div>
+      <div class="st {{ lbCls }}"><img src="{{ lbSrc }}" alt="{{ lbCap }}"></div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":6800}}'>
+const U = function (id) { return '/_blob/' + id; };
+const KEY = 'nhatamdan-site-v2';
+
+const SCENES = [
+ { name: 'Mặt tiền', note: 'Dáng nhà: mái ngói xanh than, tường trắng ngà, chân đá chẻ.', a: '4775ccd7f42419786e383f2a946f9ae8', b: 'b6250c18adcba167a5e382ae17ab3f5a', x: 35, y: 97.7 },
+ { name: 'Cửa chính', note: 'Tam cấp, cửa kính chính, nhìn xuyên vào phòng khách.', a: 'e17bb6b0131e69b782b9e79c283db74b', b: '3517859ea1c28d242b3bddfdc8a2e7fa', x: 82.3, y: 95.5 },
+ { name: 'Phòng khách', note: 'Sofa chữ L có tủ gỗ góc, 3 cửa sổ chia ô, bệ bếp và giá ly phía sau.', a: '8748d863bfc8c6ab3cf5fb32519002c1', b: 'a5bc39f1c0f69f6a0f7cb07a5a647723', x: 83.3, y: 76.1 },
+ { name: 'Phòng khách nhìn ra', note: 'Từ trong nhìn ra cửa kính chính: sofa chữ L bên trái, tường TV bên phải, sân trước ngoài kính.', a: '0b16e7ae74a3408530918feeae85e1f6', b: '609ca66df7fc558fbfa8d52f7620bd6f', x: 79.2, y: 39.8 },
+ { name: 'Tường TV', note: 'Tường TV marble và kệ gỗ óc chó, khu ăn phía sau.', a: 'abf56c566a62f57e03cb4cceb41a01a1', b: '750af5ef4c7d130a3b7d187b42573298', x: 83.3, y: 55.7 },
+ { name: 'Bếp + bàn ăn', note: 'Bàn ăn 8 người, bệ bếp và quầy rượu, tủ lạnh, chậu rửa dưới cửa sổ, tủ bếp tường sau (bếp chữ U).', a: 'b55a9b2f2a9ec877917ac7ca141e4021', b: '8e958e77e8ea9619560c0c979a7aaf6e', x: 70.8, y: 35.2 },
+ { name: 'Toàn cảnh từ trong ra', note: 'Từ cuối khu bếp nhìn xuyên bàn ăn, phòng khách ra cửa chính 3 tấm kính.', a: '8e005f79e1b082972a61c7d576dbc9c8', b: '6bb08d494d7a27bee594707cc733ffe9', x: 91.7, y: 8 },
+ { name: 'Lối đi nội bộ', note: 'Vách kính full tường bên trái, cửa trượt hai phòng ngủ bên phải.', a: '3d55c57448d0f34d0a588bf98315ebc8', b: '9fd4bb133d57ba93b8353407c27f9883', x: 55.8, y: 78.4 },
+ { name: 'Lối đi nhìn vào', note: 'Từ đầu lối đi phía phòng ngủ nhìn dọc sang phòng khách: cửa trượt hai phòng ngủ bên trái, dãy cửa sổ mặt tiền bên phải.', a: '59dc14e843c6eea88e2df00f7457e36e', b: '2788f3c5d68d3e95640fc8b49ea715d1', x: 5, y: 78.4 },
+ { name: 'Phòng ngủ 1', note: 'Giường, bàn làm việc, vách kính ra hành lang vườn.', a: 'd9ce135b40cd6bcb2fdb02d1b3b9ba91', b: '650cf93b016c414b0fbbbcd9ab08b1a2', x: 18.3, y: 55.7 },
+ { name: 'Hành lang vườn', note: 'Khoảng lộ thiên sau hai phòng ngủ, nắng từ trời, chậu cây.', a: '8ac2222bdf2ad1a4ac09220fb794f782', b: '0f50625b8daeeaf75ca901fed2647b50', x: 6.7, y: 9.1 },
+ { name: 'Toàn cảnh trên cao', note: 'Mái chữ L và hành lang lộ thiên, nhìn từ trên xuống.', a: 'a62be11aba593676fb9494a1f94bbd01', b: '4dbb33aab3db2cf2b32f0c695b09edc0', x: 50, y: 50 }
+];
+
+const MASSING = [
+ { img: '8a4c774b7fcfbcff8474f5944ea43908', name: 'Mặt tiền', note: 'Nhìn thẳng vào mặt tiền: mái, cửa chính 3 tấm kính, hai cửa sổ.' },
+ { img: '506404364b0f5954848d998846056d98', name: 'Góc 3/4', note: 'Hình khối nhìn chéo từ ngoài sân.' },
+ { img: '7625f99be17c94801929d1e140be2c90', name: 'Toàn cảnh trên cao', note: 'Mái chữ L, hành lang lộ thiên và vị trí so với sân trống.' },
+ { img: '2a3d259aa2b62868f8ce80ca8ee61573', name: 'Cắt mái, nhìn mặt bằng', note: 'Bóc mái để thấy bố trí phòng trong khối nhà.' }
+];
+
+const ROOMS = [
+ ['Lối đi nội bộ', '8,6 × 2 m', '17,2 m²', 'Gạch marble kem'],
+ ['Phòng ngủ 1', '3,5 × 5 m', '17,5 m²', 'Sàn gỗ sồi'],
+ ['WC (PN1)', '1,6 × 2 m', '3,2 m²', 'Gạch WC'],
+ ['WC (PN2)', '1,6 × 2 m', '3,2 m²', 'Gạch WC'],
+ ['Tủ âm tường', '1,6 × 1 m', '1,6 m²', 'Sàn gỗ sồi'],
+ ['Phòng ngủ 2', '3,5 × 5 m', '17,5 m²', 'Sàn gỗ sồi'],
+ ['Hành lang vườn lộ thiên (đón nắng trời)', '8,6 × 1,5 m', '12,9 m²', 'Đá lát ngoài trời'],
+ ['Phòng khách + bếp', '4,5 × 8,5 m', '38,2 m²', 'Gạch marble kem']
+];
+
+const STATS = [
+ ['Diện tích xây dựng', '111,4 m²', '13,1 × 8,5 m'], ['Số tầng', '1 tầng', 'Cao tầng 3,2 m'],
+ ['Cốt nền', '+0,45 m', 'So với mặt sân'], ['Phòng', '2 ngủ · 2 WC', 'Khách và bếp liền nhau'],
+ ['Tường', '200 / 100 mm', 'Tường ngoài / tường ngăn'], ['Mái', '4 mái, dốc 25°', 'Hai mái ghép chữ L, ngói phẳng'],
+ ['Cửa', '16 ô cửa', 'Khung nhôm đen, kính cường lực'], ['Hướng', 'Cửa chính hướng Nam', 'Giả định, chưa xác nhận']
+];
+
+const DOORS = [
+ ['S1', 'Cửa sổ', '3 × 2,2 m', '0,5 m', '4', 'Lối đi nội bộ / ngoài nhà'],
+ ['S2', 'Cửa sổ', '3 × 2,2 m', '0,5 m', '4', 'Lối đi nội bộ / ngoài nhà'],
+ ['C1', 'Cửa kính', '3 × 2,7 m', '—', '3', 'Phòng khách + bếp / ngoài nhà'],
+ ['C2', 'Lối mở', '1,2 × 2,6 m', '—', '—', 'ngoài nhà / Hành lang vườn lộ thiên'],
+ ['S3', 'Cửa sổ', '1,2 × 2,4 m', '0,45 m', '2 × 3', 'Phòng khách + bếp / ngoài nhà'],
+ ['S4', 'Cửa sổ', '1,2 × 2,4 m', '0,45 m', '2 × 3', 'Phòng khách + bếp / ngoài nhà'],
+ ['S5', 'Cửa sổ', '1,2 × 2,4 m', '0,45 m', '2 × 3', 'Phòng khách + bếp / ngoài nhà'],
+ ['S6', 'Cửa sổ', '1,5 × 1,45 m', '1 m', '2', 'Phòng khách + bếp / ngoài nhà'],
+ ['C3', 'Cửa kính', '3,25 × 2,7 m', '—', '3', 'Hành lang vườn lộ thiên / Phòng ngủ 1'],
+ ['C4', 'Cửa kính', '3,3 × 2,7 m', '—', '3', 'Hành lang vườn lộ thiên / Phòng ngủ 2'],
+ ['C5', 'Cửa trượt', '0,95 × 2,1 m', '—', '—', 'Phòng ngủ 1 / Lối đi nội bộ'],
+ ['C6', 'Cửa trượt', '0,95 × 2,1 m', '—', '—', 'Phòng ngủ 2 / Lối đi nội bộ'],
+ ['C7', 'Cửa đi', '0,7 × 2,1 m', '—', '—', 'Phòng ngủ 1 / WC (PN1)'],
+ ['C8', 'Cửa đi', '0,7 × 2,1 m', '—', '—', 'WC (PN2) / Phòng ngủ 2'],
+ ['C9', 'Cửa kính', '1,4 × 2,7 m', '—', '2', 'ngoài nhà / Lối đi nội bộ'],
+ ['C10', 'Cửa kính', '1,4 × 2,7 m', '—', '2', 'Hành lang vườn lộ thiên / Phòng khách + bếp']
+];
+
+const PROPS = [
+ ['Bàn làm việc', '2', '1,2 × 0,6 × 0,75 m', '—', 'Phòng ngủ 1, Phòng ngủ 2'],
+ ['Giường 1,8×2,0', '2', '2 × 1,8 × 0,5 m', '—', 'Phòng ngủ 1, Phòng ngủ 2'],
+ ['Tủ', '2', '0,9 × 0,7 × 2,4 m', '—', 'Tủ âm tường'],
+ ['Kệ TV', '1', '1,4 × 0,4 × 0,3 m', '0,3 m', 'Phòng khách + bếp'],
+ ['Sofa chữ L', '1', '2 × 0,85 × 0,42 m', '—', 'Phòng khách + bếp'],
+ ['Sofa chữ L (cạnh ngắn)', '1', '1,15 × 0,85 × 0,42 m', '—', 'Phòng khách + bếp'],
+ ['Bếp', '1', '3 × 0,6 × 0,9 m', '—', 'Phòng khách + bếp'],
+ ['Tủ bếp trên', '1', '3 × 0,35 × 0,9 m', '1,5 m', 'Phòng khách + bếp'],
+ ['Chậu rửa', '1', '1,2 × 0,6 × 0,9 m', '—', 'Phòng khách + bếp'],
+ ['Bệ bếp + tủ rượu', '1', '2 × 0,6 × 0,9 m', '—', 'Phòng khách + bếp'],
+ ['Giá ly treo', '1', '1,9 × 0,44 × 0,3 m', '2 m', 'Phòng khách + bếp'],
+ ['Tủ lạnh', '1', '0,7 × 0,7 × 1,8 m', '—', 'Phòng khách + bếp'],
+ ['Bàn ăn', '1', '1,6 × 0,8 × 0,75 m', '—', 'Phòng khách + bếp'],
+ ['Tủ gỗ', '1', '0,85 × 0,85 × 0,65 m', '—', 'Phòng khách + bếp']
+];
+
+const MATS = [
+ ['Ngói phẳng xanh than', '#222a34'], ['Sỏi sân', '#cfc6b4'], ['Sơn tường trắng ngà', '#f1ece3'], ['Đá chẻ tối chân tường', '#4a4846'],
+ ['Marble trắng', '#ece9e4'], ['Gạch marble kem 120 × 60', '#e6dccd'], ['Gỗ óc chó', '#4a2f1f'], ['Sàn gỗ sồi', '#9a6f47'],
+ ['Gạch WC xám', '#bdb8b0'], ['Đá lát ngoài trời', '#b9b3a8'], ['Bọc ghế màu champagne', '#b9a283'], ['Vải bọc kem', '#e4ddd0'],
+ ['Màn hình TV', '#0d0d0d'], ['Tủ bếp trắng', '#f2f0ec'], ['Đồng thau', '#b8955a'], ['Cây xanh', '#2f5223']
+];
+
+const DESIGN_IN = [
+ 'Sàn phòng khách, bếp, lối đi: gạch giả marble xám nhạt khổ lớn 120 × 60 cm, vân trắng mờ, bề mặt satin. Phòng ngủ: sàn gỗ sồi tấm dài.',
+ 'Tường sơn trắng ngà. Mảng tường điểm (tường TV) ốp tấm sứ khổ lớn bóng màu ngà, vân xám mảnh.',
+ 'Điểm nhấn: lam gỗ óc chó dựng đứng hai bên tường TV và sau đầu giường.',
+ 'Trần phẳng màu trắng, có hộp đèn hắt LED 3000 K quanh trần và vài đèn âm trần đen mỏng. Không dùng đèn chùm.',
+ 'Mọi cửa sổ và cửa kính có rèm hai lớp: vải lanh xám than và voan trắng, kéo gọn hai bên.',
+ 'Khung cửa nhôm đen mờ, mảnh.',
+ 'Bọc nệm màu kem, be; gối màu nâu cognac và một gối họa tiết răng cưa đen trắng.',
+ 'Đồ gỗ rời bằng óc chó, cạnh bo mềm. Mặt đá màu xám vân marble.',
+ 'Phụ kiện kim loại đen mờ và một ít đồng thau (đèn tường, tay nắm, chân đèn).',
+ 'Không khí chung: sang trọng hiện đại, ánh sáng ấm hòa ánh sáng ban ngày.'
+];
+
+const DESIGN_OUT = [
+ 'Mái 4 mái ghép chữ L, ngói phẳng màu xanh than, diềm mái trắng.',
+ 'Tường ngoài trắng ngà, chân tường ốp đá chẻ tối màu dọc mặt tiền, khung cửa đen.',
+ 'Cửa chính 3 tấm kính rộng 3,0 m nằm giữa tường phòng khách; hai cửa sổ 4 ô bậu cao 0,5 m ở mặt tiền.',
+ 'Tam cấp hai bậc đá marble dẫn vào cửa chính. Sân lát đá xám nhạt, thảm cỏ và cây thấp dọc chân tường.',
+ 'Hành lang vườn phía sau lộ thiên, lát đá, có chậu cây, đón nắng trời vào hai phòng ngủ qua vách kính.',
+ 'Tường dày 200 mm (tường ngoài), 100 mm (tường ngăn); sàn nâng cốt +0,45 m; chiều cao tầng 3,2 m.'
+];
+
+const VERSIONS = [
+ ['version1', '2026-12-11', 'Thiết kế đầu tiên; bố trí được làm lại trực tiếp trong v1 theo các bản phác của chủ nhà.'],
+ ['version2', '2026-12-11', 'Dãy WC 1,6 × 2 m và tủ âm tường 1 m giữa hai phòng ngủ 3,5 × 5 m, phòng khách 4,5 × 7 m, cửa trượt, hành lang vườn lộ thiên, bàn ăn 8 người, nhà 13,1 × 8,5 m = 111,35 m². Mặt bằng đã duyệt, massing clay xong.'],
+ ['version3', '2026-12-11', 'Phòng khách và bếp nới thành 4,5 × 8,5 m, chiếm phần hành lang vườn phía sau; hành lang còn 8,6 m, bếp chữ U. Mặt bằng đã duyệt.'],
+ ['version4', '2026-12-11', 'Thêm góc bếp và bàn ăn. Bỏ video: mỗi góc một ảnh Blender và một ảnh AI.'],
+ ['version5', '2026-12-12', 'Cửa chính 3 cánh rộng 3,0 m nằm giữa tường phòng khách, bỏ mảng ốp đá xám; 2 cửa kính lối đi thu còn 3,0 m, bậu cao 0,5 m; cửa sổ bếp to hơn và tủ bếp trên; mặt bằng có bảng cửa và bảng tủ.'],
+ ['version6', '2026-12-12', 'Thêm góc toàn cảnh từ cuối bếp ra cửa chính; thêm bước soi lỗi và kiểm tra đồng bộ giữa các view.']
+];
+
+const G = [
+{id:'mong',name:'A. Móng và nền',items:[
+ ['dao-mong','Đào đất, đổ bê tông lót móng','m dài',79.1,'m','Dọc theo tường 200 (58,3 m) và tường 100 (20,8 m)'],
+ ['mong-200','Móng băng BTCT + giằng móng dưới tường 200','m dài',58.3,'m','Chu vi ngoài 43,2 m + 15,1 m tường ngăn 200 (PN2 / hành lang vườn)'],
+ ['mong-100','Móng nông dưới tường 100','m dài',20.8,'m','Tường ngăn WC, tủ âm tường, lối đi'],
+ ['tuong-mong','Xây tường móng gạch lên cốt +0,45, chống thấm chân tường','m²',35.6,'m','79,1 m × cao 0,45 m'],
+ ['dap-nen','Đắp đất / cát nền, đầm chặt','m³',50.1,'m','111,35 m² × 0,45 m'],
+ ['be-tong-nen','Bê tông lót nền','m²',111.4,'m','Toàn bộ sàn, kể cả hành lang vườn']]},
+{id:'than',name:'B. Phần thân',items:[
+ ['cot','Cột BTCT (khoảng 200 × 200)','cột',19,'e','Chia khoảng 3 m trên chu vi tường 200, cao 3,2 m'],
+ ['giang','Giằng đỉnh tường','m dài',79.1,'m','Trên toàn bộ tường 200 và tường 100'],
+ ['lanh-to','Lanh tô các ô cửa','m dài',28,'m','Tổng bề rộng các ô cửa: 24,65 m ngoài + 3,3 m trong nhà'],
+ ['xay-200','Xây tường 200 (đã trừ cửa)','m²',126.1,'m','58,3 m × 3,2 m trừ 60,5 m² cửa'],
+ ['xay-100','Xây tường 100 (đã trừ cửa)','m²',59.6,'m','20,8 m × 3,2 m trừ 6,9 m² cửa'],
+ ['trat','Trát tường 2 mặt (200 và 100)','m²',371.4,'m','(126,1 + 59,6) × 2 mặt'],
+ ['keo-thep','Mái: khung kèo thép mạ, xà gồ','m²',146,'m','Hai mái ghép chữ L, mặt bằng ≈ 132 m², dốc 25°'],
+ ['ngoi','Mái: lợp ngói phẳng xanh than','m²',146,'m','Bằng diện tích mái nghiêng'],
+ ['up-noc','Úp nóc, bờ chảy, ngói rìa, phụ kiện','m dài',60,'e','Ước tính từ hình dạng mái chữ L'],
+ ['mang-xoi','Diềm mái, máng xối, ống thoát nước mái','m dài',55,'e','Chu vi mái ≈ 55 m'],
+ ['tran','Trần thạch cao khung chìm (hộp đèn hắt)','m²',98.5,'m','Sàn có mái: 111,4 − 12,9 m² hành lang lộ thiên'],
+ ['cach-nhiet','Lớp cách nhiệt trên trần','m²',98.5,'m','Bằng diện tích trần']]},
+{id:'hoan-thien',name:'C. Hoàn thiện',items:[
+ ['son-trong','Bả matit + sơn tường trong nhà','m²',213.8,'m','Mặt trong tường ngoài 126,1 + tường ngăn 119,3 − 31,6 m² ốp WC'],
+ ['son-tran','Bả matit + sơn trần','m²',98.5,'m','Bằng diện tích trần'],
+ ['son-ngoai','Bả matit + sơn tường ngoài nhà','m²',120.2,'m','126,1 m² − 5,9 m² ốp đá chân tường'],
+ ['da-che','Ốp đá chẻ chân tường mặt tiền','m²',5.9,'m','13,1 m × cao 0,45 m'],
+ ['lat-marble','Lát gạch marble 120 × 60 (phòng khách, bếp, lối đi)','m²',55.4,'m','Lối đi 17,2 + phòng khách bếp 38,2'],
+ ['lat-go','Lát sàn gỗ (2 phòng ngủ + tủ âm tường)','m²',36.6,'m','17,5 × 2 + 1,6'],
+ ['len-chan','Len chân tường','m dài',80,'e','Chu vi các phòng, trừ WC'],
+ ['lat-da-hl','Lát đá hành lang vườn lộ thiên, tạo dốc thoát nước','m²',12.9,'m','8,6 × 1,5 m'],
+ ['ga-thu','Ga thu nước mưa hành lang','cái',2,'e','Hai đầu hành lang'],
+ ['wc-sanwc','Lát sàn WC','m²',6.4,'m','2 phòng × 3,2 m²'],
+ ['wc-op','Ốp tường WC (cao 2,4 m)','m²',31.6,'m','Chu vi 2 WC × 2,4 m trừ cửa'],
+ ['wc-ct','Chống thấm WC','phòng',2,'m','2 WC'],
+ ['tam-cap','Bậc tam cấp đá marble lối vào chính','m²',4.4,'m','Rộng 3,0 m, 2 bậc'],
+ ['op-tv','Ốp đá / gạch khổ lớn tường TV','m²',4.35,'m','1,5 × 2,9 m'],
+ ['op-lam','Ốp lam gỗ óc chó hai bên tường TV','m²',4,'e','Hai dải đứng hai bên'],
+ ['op-dau-giuong','Ốp lam gỗ đầu giường (2 phòng ngủ)','m²',6.24,'m','2 × 2,4 × 1,3 m'],
+ ['op-bep','Ốp tường bếp (đá hoặc gạch khổ lớn)','m²',4.5,'e','Sau bếp 3,0 m + cạnh chậu rửa']]},
+{id:'cua',name:'D. Cửa (khung nhôm đen, kính cường lực)',items:[
+ ['cua-so','Cửa sổ S1–S6, kính chia ô (khung đen)','m²',24,'m','S1 + S2 6,6 · S3–S5 2,88 mỗi cái · S6 2,17'],
+ ['cua-kinh','Cửa đi kính C1, C3, C4, C9, C10','m²',33.4,'m','C1 8,1 · C3 8,78 · C4 8,91 · C9, C10 3,78 mỗi cái'],
+ ['loi-mo','Lối mở C2 (1,2 × 2,6 m), ốp viền hoàn thiện','cái',1,'m','Không có cánh'],
+ ['cua-truot','Cửa trượt phòng ngủ C5, C6 (0,95 × 2,1 m)','bộ',2,'m','Hai phòng ngủ ra lối đi'],
+ ['cua-wc','Cửa đi WC C7, C8 (0,7 × 2,1 m)','bộ',2,'m','Hai WC'],
+ ['phu-kien-cua','Khóa, bản lề, phụ kiện cửa','gói',1,'e','Cho toàn bộ cửa đi']]},
+{id:'dien-nuoc',name:'E. Điện, nước, điều hòa',items:[
+ ['den-am','Đèn âm trần (downlight đen mỏng)','cái',30,'e','Khách + bếp 12, lối đi 4, phòng ngủ 8, WC 2, còn lại 4'],
+ ['led','Đèn LED hắt trần và đầu giường','m dài',60,'e','Hộp đèn trần khách, bếp, hai đầu giường'],
+ ['o-cam','Ổ cắm','cái',35,'e','Tạm tính theo công năng từng phòng'],
+ ['cong-tac','Công tắc','cái',20,'e','Tạm tính'],
+ ['tu-dien','Tủ điện + aptomat','bộ',1,'e','Một tủ tổng'],
+ ['day-dien','Đi dây điện, ống luồn âm tường, toàn nhà','m²',111.4,'m','Theo diện tích sàn'],
+ ['dieu-hoa','Điều hòa (2 phòng ngủ + phòng khách)','cái',3,'e','Gồm ống đồng đi âm. Bỏ tích nếu tự mua'],
+ ['diem-nuoc','Điểm cấp thoát nước đi âm','điểm',12,'e','2 WC × 4 điểm, bếp 2, giặt / vườn 2'],
+ ['be-phot','Bể phốt','cái',1,'e','Một bể cho 2 WC'],
+ ['bon-nuoc','Bồn nước + máy bơm','bộ',1,'e','']]},
+{id:'ve-sinh',name:'F. Thiết bị vệ sinh',items:[
+ ['bon-cau','Bồn cầu','cái',2,'m','2 WC'],
+ ['lavabo','Lavabo + vòi','bộ',2,'m','2 WC'],
+ ['sen','Sen tắm + vách kính','bộ',2,'e','2 WC'],
+ ['nuoc-nong','Máy nước nóng','cái',2,'e','2 WC'],
+ ['phu-kien-wc','Gương, kệ, móc, giấy, phụ kiện WC','bộ',2,'e','2 WC']]},
+{id:'noi-that',name:'G. Nội thất (theo mặt bằng)',items:[
+ ['giuong','Giường 1,8 × 2,0 m (nệm, chân giường)','bộ',2,'m','PN1, PN2'],
+ ['tap-dau-giuong','Táp đầu giường','cái',2,'m','Mỗi phòng 1'],
+ ['ban-lam-viec','Bàn làm việc 1,2 × 0,6 m','cái',2,'m','Mỗi phòng 1'],
+ ['ghe-lam-viec','Ghế làm việc','cái',2,'m','Mỗi phòng 1'],
+ ['tu-quan-ao','Tủ quần áo âm tường 0,7 × 0,9 × 2,4 m','cái',2,'m','Giữa hai WC'],
+ ['ke-tv','Kệ TV treo 1,4 m','cái',1,'m','Tường TV'],
+ ['tv','TV (65–75 inch)','cái',1,'e','Bỏ tích nếu tự mua'],
+ ['sofa','Sofa chữ L (cạnh dài 2,0 m + cạnh ngắn 1,15 m)','bộ',1,'m','Phòng khách'],
+ ['ban-tra','Bàn trà 0,8 × 1,2 m','cái',1,'m',''],
+ ['tu-goc','Tủ gỗ góc 0,85 × 0,85 m','cái',1,'m','Cạnh sofa'],
+ ['tu-bep-duoi','Tủ bếp dưới (3,0 m + cạnh chậu 1,2 m)','m dài',4.2,'m','Bếp chữ U'],
+ ['tu-bep-tren','Tủ bếp trên cao 0,9 m, treo cách sàn 1,5 m','m dài',3,'m','Dài 3,0 m'],
+ ['dao-bep','Bệ bếp + tủ rượu gỗ óc chó','m dài',2,'m','2,0 × 0,6 m'],
+ ['mat-da','Mặt đá bếp (kể cả bệ bếp)','m dài',6.2,'m','4,2 + 2,0 m, rộng 0,6 m'],
+ ['chau-rua','Chậu rửa + vòi bếp','bộ',1,'m',''],
+ ['bep-hut','Bếp từ + máy hút mùi','bộ',1,'e','Chưa có trong mặt bằng, mình thêm'],
+ ['tu-lanh','Tủ lạnh 0,7 × 0,7 m','cái',1,'m','Bỏ tích nếu tự mua'],
+ ['gia-ly','Giá treo ly trên bệ bếp (1,9 m)','cái',1,'m',''],
+ ['ban-an','Bàn ăn 1,6 × 0,8 m','cái',1,'m',''],
+ ['ghe-an','Ghế ăn','cái',8,'m','8 chỗ'],
+ ['rem','Rèm 2 lớp (vải + voan), kể cả ray ẩn trần','m dài',24,'e','Cửa sổ và cửa kính nhìn ra ngoài'],
+ ['cay','Cây xanh có chậu bê tông, hành lang vườn','cây',3,'m','3 cây']]},
+{id:'khac',name:'H. Ngoài nhà và chi phí khác (ngoài phạm vi thiết kế, nhập số lượng nếu làm)',items:[
+ ['ep-coc','Ép cọc / xử lý nền yếu (nếu cần)','gói',0,'e','Phụ thuộc khảo sát đất'],
+ ['san','Sân, lối đi lát đá quanh nhà','m²',0,'e','Chưa đo'],
+ ['cong-rao','Cổng, tường rào','m dài',0,'e','Chưa đo'],
+ ['dien-nuoc-vao','Kéo điện, nước từ ngoài vào','gói',0,'e',''],
+ ['thiet-ke','Phí thiết kế, giám sát','gói',0,'e',''],
+ ['xin-phep','Xin phép xây dựng, hồ sơ','gói',0,'e','']]}
+];
+
+function fmt(n) { return Math.round(n).toLocaleString('vi-VN'); }
+function money(v) {
+  if (v >= 1e9) return (v / 1e9).toFixed(3).replace('.', ',') + ' tỷ';
+  if (v >= 1e6) return (v / 1e6).toFixed(1).replace('.', ',') + ' triệu';
+  return fmt(v) + ' đ';
+}
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = {
+      scene: 0, mode: 'a', cmp: 50, lb: null,
+      openDoors: false, openProps: false, openMats: false, openVers: false,
+      p: {}, q: {}, off: {}, closed: {}, pc: { c: '5', o: '0', v: '0' },
+      onlyEmpty: false, copied: false, armed: false, showOut: false, outText: ''
+    };
+  }
+
+  componentDidMount() {
+    try {
+      const r = localStorage.getItem(KEY);
+      if (r) {
+        const o = JSON.parse(r);
+        const closed = o.closed || {};
+        this.setState({ p: o.p || {}, q: o.q || {}, off: o.off || {}, closed: closed, pc: Object.assign({ c: '5', o: '0', v: '0' }, o.pc || {}) });
+      } else {
+        const closed = {};
+        G.forEach(function (g, i) { if (i > 0) closed[g.id] = true; });
+        this.setState({ closed: closed });
+      }
+    } catch (e) {
+      const closed = {};
+      G.forEach(function (g, i) { if (i > 0) closed[g.id] = true; });
+      this.setState({ closed: closed });
+    }
+  }
+
+  upd(patch) {
+    const m = Object.assign({}, this.state, patch);
+    this.setState(patch);
+    try { localStorage.setItem(KEY, JSON.stringify({ p: m.p, q: m.q, off: m.off, closed: m.closed, pc: m.pc })); } catch (e) {}
+  }
+
+  qtyOf(it) {
+    const raw = this.state.q[it[0]];
+    if (raw === undefined) return it[3];
+    const v = parseFloat(String(raw).replace(',', '.'));
+    return isNaN(v) ? 0 : v;
+  }
+
+  tsv(direct, c, o, v) {
+    const st = this.state;
+    const self = this;
+    const L = ['Nhóm\tHạng mục\tĐơn vị\tSố lượng\tĐơn giá\tThành tiền'];
+    G.forEach(function (g) {
+      g.items.forEach(function (it) {
+        if (st.off[it[0]]) return;
+        const q = self.qtyOf(it);
+        const p = parseInt(st.p[it[0]] || '0', 10) || 0;
+        L.push([g.name, it[1], it[2], String(q).replace('.', ','), p, q * p].join('\t'));
+      });
+    });
+    L.push('', 'Chi phí trực tiếp\t\t\t\t\t' + Math.round(direct), 'Dự phòng ' + st.pc.c + '%\t\t\t\t\t' + Math.round(c), 'Quản lý + lợi nhuận ' + st.pc.o + '%\t\t\t\t\t' + Math.round(o), 'VAT ' + st.pc.v + '%\t\t\t\t\t' + Math.round(v), 'TỔNG CUỐI\t\t\t\t\t' + Math.round(direct + c + o + v));
+    return L.join('\n');
+  }
+
+  renderVals() {
+    const self = this;
+    const st = this.state;
+    const n = SCENES.length;
+    const sc = SCENES[st.scene];
+    const clip = st.mode === 'a' ? 'inset(0 0 0 0)' : (st.mode === 'b' ? 'inset(0 100% 0 0)' : 'inset(0 ' + (100 - st.cmp) + '% 0 0)');
+    const pad = function (i) { return (i < 9 ? '0' : '') + (i + 1); };
+
+    /* BOQ numbers */
+    let direct = 0, filled = 0, counted = 0;
+    const gs = {};
+    const groups = G.map(function (g) {
+      let sub = 0;
+      const rows = [];
+      g.items.forEach(function (it) {
+        const id = it[0];
+        const on = !st.off[id];
+        const price = parseInt(st.p[id] || '0', 10) || 0;
+        const q = self.qtyOf(it);
+        const t = q * price;
+        if (on) sub += t;
+        if (on && q > 0) { counted++; if (price) filled++; }
+        if (st.onlyEmpty && (price > 0 || !on || q <= 0)) return;
+        rows.push({
+          name: it[1], unit: it[2], note: it[5], on: on,
+          cls: on ? '' : 'off',
+          kcls: it[4], klabel: it[4] === 'm' ? 'đo' : 'tạm tính',
+          qtyStr: st.q[id] !== undefined ? String(st.q[id]) : String(it[3]),
+          priceStr: price ? fmt(price) : '',
+          totStr: t ? fmt(t) : '0',
+          onChk: function (e) { const off = Object.assign({}, self.state.off); off[id] = !e.target.checked; self.upd({ off: off }); },
+          onQty: function (e) { const q2 = Object.assign({}, self.state.q); q2[id] = e.target.value; self.upd({ q: q2 }); },
+          onPrice: function (e) { const p2 = Object.assign({}, self.state.p); const d = e.target.value.replace(/\D/g, ''); if (d) p2[id] = d; else delete p2[id]; self.upd({ p: p2 }); }
+        });
+      });
+      gs[g.id] = sub;
+      direct += sub;
+      return {
+        name: g.name, totalStr: fmt(sub), rows: rows, open: !st.closed[g.id],
+        toggle: function () { const c2 = Object.assign({}, self.state.closed); c2[g.id] = !c2[g.id]; self.upd({ closed: c2 }); }
+      };
+    });
+    const pc = function (k) { return parseFloat(String(st.pc[k]).replace(',', '.')) || 0; };
+    const c = direct * pc('c') / 100;
+    const o = (direct + c) * pc('o') / 100;
+    const pre = direct + c + o;
+    const v = pre * pc('v') / 100;
+    const tot = pre + v;
+    const mx = Math.max.apply(null, [1].concat(G.map(function (g) { return gs[g.id]; })));
+    const bars = G.map(function (g) {
+      return { name: g.name.split('(')[0].split(' và ngoài')[0], w: (gs[g.id] / mx * 100) + '%', label: (direct ? (gs[g.id] / direct * 100).toFixed(1).replace('.', ',') : '0') + ' % · ' + money(gs[g.id]) };
+    });
+    const setPc = function (k) { return function (e) { const pc2 = Object.assign({}, self.state.pc); pc2[k] = e.target.value; self.upd({ pc: pc2 }); }; };
+    const tog = function (k) { return function () { const o2 = {}; o2[k] = !self.state[k]; self.setState(o2); }; };
+
+    return {
+      /* walkthrough */
+      imgA: U(sc.a), imgB: U(sc.b), clip: clip,
+      sceneName: sc.name, sceneNote: sc.note, sceneNo: pad(st.scene) + ' / ' + n,
+      dotLeft: sc.x + '%', dotTop: sc.y + '%',
+      isC: st.mode === 'c', cmp: st.cmp, cmpLeft: st.cmp + '%',
+      onCmp: function (e) { self.setState({ cmp: parseInt(e.target.value, 10) }); },
+      clsA: st.mode === 'a' ? 'on' : '', clsB: st.mode === 'b' ? 'on' : '', clsC: st.mode === 'c' ? 'on' : '',
+      setA: function () { self.setState({ mode: 'a' }); },
+      setB: function () { self.setState({ mode: 'b' }); },
+      setC: function () { self.setState({ mode: 'c' }); },
+      prev: function () { self.setState({ scene: (self.state.scene + n - 1) % n }); },
+      next: function () { self.setState({ scene: (self.state.scene + 1) % n }); },
+      openLb: function () { const s2 = SCENES[self.state.scene]; self.setState({ lb: { src: U(self.state.mode === 'b' ? s2.b : s2.a), cap: s2.name, wide: false } }); },
+      openPlan: function () { self.setState({ lb: { src: U('d2a2dc9350853f9c4339eb654f1340a6'), cap: 'Mặt bằng tầng trệt', wide: true } }); },
+      closeLb: function () { self.setState({ lb: null }); },
+      lbOn: !!st.lb, lbSrc: st.lb ? st.lb.src : '', lbCap: st.lb ? st.lb.cap : '', lbCls: st.lb && st.lb.wide ? 'w' : '',
+      scenes: SCENES.map(function (s, i) {
+        return { img: U(s.a), name: s.name, no: pad(i), cls: i === st.scene ? 'on' : '', pick: function () { self.setState({ scene: i }); } };
+      }),
+
+      /* data tables */
+      rooms: ROOMS.map(function (r) { return { name: r[0], size: r[1], area: r[2], floor: r[3] }; }),
+      massing: MASSING.map(function (m) { return { img: U(m.img), name: m.name, note: m.note }; }),
+      stats: STATS.map(function (s) { return { k: s[0], v: s[1], n: s[2] }; }),
+      designIn: DESIGN_IN, designOut: DESIGN_OUT,
+      doors: DOORS.map(function (d) { return { a: d[0], b: d[1], c: d[2], d: d[3], e: d[4], f: d[5] }; }),
+      props: PROPS.map(function (p) { return { a: p[0], b: p[1], c: p[2], d: p[3], e: p[4] }; }),
+      mats: MATS.map(function (m) { return { n: m[0], c: m[1] }; }),
+      versions: VERSIONS.map(function (x) { return { a: x[0], b: x[1], c: x[2] }; }),
+      openDoors: st.openDoors, togDoors: tog('openDoors'), pmDoors: st.openDoors ? '−' : '+',
+      openProps: st.openProps, togProps: tog('openProps'), pmProps: st.openProps ? '−' : '+',
+      openMats: st.openMats, togMats: tog('openMats'), pmMats: st.openMats ? '−' : '+',
+      openVers: st.openVers, togVers: tog('openVers'), pmVers: st.openVers ? '−' : '+',
+
+      /* boq */
+      groups: groups, bars: bars,
+      sDirect: fmt(direct) + ' đ', sAdd: fmt(c + o + v) + ' đ', sTotal: fmt(tot) + ' đ',
+      sWords: tot ? '≈ ' + money(tot) : 'Điền đơn giá để tính', sM2: fmt(tot / 111.35) + ' đ',
+      progW: (counted ? filled / counted * 100 : 0) + '%', progT: 'Đã có giá ' + filled + ' / ' + counted + ' dòng',
+      onlyEmpty: st.onlyEmpty, togEmpty: function () { self.setState({ onlyEmpty: !self.state.onlyEmpty }); },
+      expandAll: function () { self.upd({ closed: {} }); },
+      collapseAll: function () { const c2 = {}; G.forEach(function (g) { c2[g.id] = true; }); self.upd({ closed: c2 }); },
+      pcC: st.pc.c, pcO: st.pc.o, pcV: st.pc.v, onPcC: setPc('c'), onPcO: setPc('o'), onPcV: setPc('v'),
+      showOut: st.showOut, outText: st.outText,
+      copyLabel: st.copied ? 'Đã sao chép' : 'Sao chép bảng (dán vào Excel)',
+      copyTable: function () {
+        const t = self.tsv(direct, c, o, v);
+        const done = function () { self.setState({ copied: true, showOut: false }); setTimeout(function () { self.setState({ copied: false }); }, 1800); };
+        const fail = function () { self.setState({ showOut: true, outText: t }); };
+        try { navigator.clipboard.writeText(t).then(done, fail); } catch (e) { fail(); }
+      },
+      resetLabel: st.armed ? 'Bấm lần nữa để xoá hết giá' : 'Xoá hết giá',
+      resetAll: function () {
+        if (!self.state.armed) { self.setState({ armed: true }); setTimeout(function () { self.setState({ armed: false }); }, 3000); return; }
+        self.upd({ p: {}, q: {}, off: {}, armed: false });
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>
