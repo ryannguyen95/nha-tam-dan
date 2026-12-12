@@ -134,6 +134,15 @@ def main():
 
     # floor plan: crop the drawing only (tables are rendered in HTML)
     plan = V / "03-floorplan/plan-F1.png"
+    # re-render labels in the site font (Be Vietnam Pro); same pixel size, so crop/dot math is unchanged
+    svg_src, plan_font = V / "03-floorplan/plan-F1.svg", img / "_plan-font.png"
+    if svg_src.exists():
+        r = subprocess.run(["node", str(Path(__file__).parent / "plan_fonts.js"), str(svg_src), str(plan_font)],
+                           capture_output=True, text=True)
+        if r.returncode == 0 and plan_font.exists():
+            plan = plan_font
+        else:
+            print("warn: plan font render failed, using original PNG:", (r.stdout + r.stderr).strip()[:200])
     sh("magick", str(plan), "-crop", "1830x1617+0+0", "+repage", "-trim", "-bordercolor", "white", "-border", "30",
        "-resize", "2000x>", "-strip", "-quality", "90", str(img / "mat-bang.jpg"))
 
@@ -142,6 +151,7 @@ def main():
     pl = plan2d.Plan(spec, spec["floors"][0], "vi")
     box = subprocess.run(["magick", str(plan), "-crop", "1830x1617+0+0", "+repage", "-format", "%@", "info:"],
                          capture_output=True, text=True, check=True).stdout.strip()  # trim box WxH+X+Y
+    plan_font.unlink(missing_ok=True)
     m = re.match(r"(\d+)x(\d+)\+(\d+)\+(\d+)", box)
     tw, th, tx, ty = map(int, m.groups())
     iw, ih = tw + 60, th + 60
