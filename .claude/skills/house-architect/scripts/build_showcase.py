@@ -101,10 +101,23 @@ def make_icons(d):
     draw(180, 0.92, "apple-touch-icon.png")
 
 
+def make_og(hero_jpg, out, title, sub):
+    """1200x630 link-preview card: facade photo, dark gradient, serif title (Georgia ships with macOS)."""
+    font = "/System/Library/Fonts/Supplemental/Georgia Bold.ttf"
+    reg = "/System/Library/Fonts/Supplemental/Georgia.ttf"
+    sh("magick", str(hero_jpg), "-resize", "1200x630^", "-gravity", "center", "-extent", "1200x630",
+       "(", "-size", "1200x630", "gradient:#00000000-#000000d8", ")", "-compose", "over", "-composite",
+       "-gravity", "southwest", "-fill", "#C42B18", "-draw", "rectangle 60,520 140,525",
+       "-font", font, "-pointsize", "84", "-fill", "#F4EFE6", "-annotate", "+60+100", title,
+       "-font", reg, "-pointsize", "30", "-fill", "#E6DDCD", "-annotate", "+60+50", sub,
+       "-strip", "-quality", "86", str(out))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", required=True)
     ap.add_argument("--title", default="Nhà Tam Dân")
+    ap.add_argument("--site", default="https://ryannguyen95.github.io/nha-tam-dan/", help="public base URL (for link previews)")
     a = ap.parse_args()
     V = Path(a.version)
     out = V / "10-showcase"
@@ -218,8 +231,14 @@ def main():
     T = Path(__file__).parent.parent / "templates"
     blob = json.dumps(data, ensure_ascii=False)
 
+    totalv = total.replace(".", ",")
+    desc = f"Hồ sơ thiết kế nhà một tầng {totalv}: mặt bằng, khối 3D, {len(finals)} góc nhìn nội thất và ngoại thất, dự toán xây dựng."
+    make_og(img / "cuoi-s01-facade.jpg" if (img / "cuoi-s01-facade.jpg").exists() else img / Path(hero).name,
+            img / "og-cover.jpg", a.title, f"Hồ sơ thiết kế · {totalv} · {beds} phòng ngủ · {len(finals)} góc nhìn")
+
     def fill(t):
-        return t.replace("__TITLE__", a.title).replace("/*BOQ_DATA*/", boq).replace("__DATA__", blob)
+        site = a.site if a.site.endswith("/") else a.site + "/"
+        return t.replace("__DESC__", desc).replace("__SITE__", site).replace("__TITLE__", a.title).replace("/*BOQ_DATA*/", boq).replace("__DATA__", blob)
 
     # One link, two pages: index.html = loader, desktop.html, m.html (mobile-only design), + PWA files.
     (out / "desktop.html").write_text(fill((T / "showcase.html").read_text()))
