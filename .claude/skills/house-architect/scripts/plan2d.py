@@ -219,7 +219,12 @@ class Plan:
                         self.text(x + w / 2, ly, f'{p["label"]} (h {p["z"]:g}–{p["z"] + p.get("h", 0):g} m)',
                                   size=9, color="#7a7a7a")
                     continue
-                self.poly([(x, y), (x + w, y), (x + w, y + d), (x, y + d)], "#ffffff", "#9a9a9a", 1)
+                if p.get("shape") == "round":
+                    ring = [(x + w / 2 + w / 2 * math.cos(math.pi * i / 16), y + d / 2 + d / 2 * math.sin(math.pi * i / 16))
+                            for i in range(32)]
+                    self.poly(ring, "#ffffff", "#9a9a9a", 1)
+                else:
+                    self.poly([(x, y), (x + w, y), (x + w, y + d), (x, y + d)], "#ffffff", "#9a9a9a", 1)
                 if p.get("label") and self.spec.get("plan", {}).get("prop_heights"):
                     p = {**p, "sub": [f"{max(w, d):g} × {min(w, d):g} × {p.get('h', 0.5):g} m"] + (
                         [p["note"]] if isinstance(p.get("note"), str) else p.get("note", []))}

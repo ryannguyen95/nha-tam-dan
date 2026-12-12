@@ -1,0 +1,2119 @@
+{
+ "project": "Nhà Tam Dân",
+ "language": "vi",
+ "lot": {
+  "width": 13.1,
+  "depth": 8.5,
+  "front": "S"
+ },
+ "defaults": {
+  "wall_thickness": 0.2,
+  "interior_wall_thickness": 0.1,
+  "floor_height": 3.2,
+  "slab": 0.15
+ },
+ "materials": {
+  "roof_tile": {
+   "color": "#222a34",
+   "roughness": 0.5
+  },
+  "gravel": {
+   "color": "#cfc6b4",
+   "roughness": 1.0
+  },
+  "paint_ivory": {
+   "color": "#f1ece3",
+   "roughness": 0.85
+  },
+  "stone_split": {
+   "color": "#4a4846",
+   "roughness": 0.9
+  },
+  "marble_white": {
+   "color": "#ece9e4",
+   "roughness": 0.12
+  },
+  "tile_marble_cream": {
+   "color": "#e6dccd",
+   "roughness": 0.12
+  },
+  "wood_walnut": {
+   "color": "#4a2f1f",
+   "roughness": 0.45
+  },
+  "wood_oak": {
+   "color": "#9a6f47",
+   "roughness": 0.4
+  },
+  "tile_wc": {
+   "color": "#bdb8b0",
+   "roughness": 0.25
+  },
+  "stone_outdoor": {
+   "color": "#b9b3a8",
+   "roughness": 0.6
+  },
+  "leather_champagne": {
+   "color": "#b9a283",
+   "roughness": 0.5
+  },
+  "fabric_cream": {
+   "color": "#e4ddd0",
+   "roughness": 0.95
+  },
+  "tv_black": {
+   "color": "#0d0d0d",
+   "roughness": 0.15
+  },
+  "cabinet_white": {
+   "color": "#f2f0ec",
+   "roughness": 0.4
+  },
+  "brass": {
+   "color": "#b8955a",
+   "roughness": 0.3,
+   "metallic": 1.0
+  },
+  "plant": {
+   "color": "#2f5223",
+   "roughness": 0.8
+  },
+  "ceramic": {
+   "color": "#f4f4f1",
+   "roughness": 0.15
+  }
+ },
+ "floors": [
+  {
+   "id": "F1",
+   "name": "Tầng trệt",
+   "elevation": 0.45,
+   "height": 3.2,
+   "rooms": [
+    {
+     "id": "passage",
+     "name": "Lối đi nội bộ",
+     "rect": [
+      0,
+      0,
+      8.6,
+      2
+     ],
+     "floor_material": "tile_marble_cream",
+     "ai": "internal hallway"
+    },
+    {
+     "id": "bed1",
+     "name": "Phòng ngủ 1",
+     "rect": [
+      0,
+      2,
+      3.5,
+      5
+     ],
+     "floor_material": "wood_oak",
+     "label_at": [
+      2.4,
+      5.8
+     ],
+     "ai": "bedroom 1"
+    },
+    {
+     "id": "wc_back",
+     "name": "WC (PN1)",
+     "rect": [
+      3.5,
+      5.3,
+      1.6,
+      1.7
+     ],
+     "floor_material": "tile_wc",
+     "ai": "bathroom of bedroom 1",
+     "label_at": [
+      4.3,
+      6.55
+     ]
+    },
+    {
+     "id": "wc_front",
+     "name": "WC (PN2)",
+     "rect": [
+      3.5,
+      2,
+      1.6,
+      1.7
+     ],
+     "floor_material": "tile_wc",
+     "ai": "bathroom of bedroom 2",
+     "label_at": [
+      4.3,
+      2.7
+     ]
+    },
+    {
+     "id": "closets",
+     "name": "Tủ âm tường",
+     "rect": [
+      3.5,
+      3.7,
+      1.6,
+      1.6
+     ],
+     "floor_material": "wood_oak",
+     "show_label": false,
+     "ai": "built-in wardrobe"
+    },
+    {
+     "id": "bed2",
+     "name": "Phòng ngủ 2",
+     "rect": [
+      5.1,
+      2,
+      3.5,
+      5
+     ],
+     "floor_material": "wood_oak",
+     "label_at": [
+      7.4,
+      5.8
+     ],
+     "ai": "bedroom 2"
+    },
+    {
+     "id": "corridor",
+     "name": "Hành lang vườn lộ thiên (đón nắng trời)",
+     "rect": [
+      0,
+      7,
+      8.6,
+      1.5
+     ],
+     "floor_material": "stone_outdoor",
+     "label_at": [
+      4.3,
+      7.6
+     ],
+     "ai": "open-air garden corridor (no roof, sunlight from the sky, stone paving, planters)"
+    },
+    {
+     "id": "living",
+     "name": "Phòng khách + bếp",
+     "rect": [
+      8.6,
+      0,
+      4.5,
+      8.5
+     ],
+     "floor_material": "tile_marble_cream",
+     "label_at": [
+      10.0,
+      0.75
+     ],
+     "ai": "living room with open kitchen and dining"
+    }
+   ],
+   "walls": [
+    {
+     "id": "front",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      13.1,
+      0
+     ],
+     "material": "paint_ivory"
+    },
+    {
+     "id": "left",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      8.5
+     ],
+     "material": "paint_ivory"
+    },
+    {
+     "id": "back",
+     "a": [
+      0,
+      8.5
+     ],
+     "b": [
+      13.1,
+      8.5
+     ],
+     "material": "paint_ivory"
+    },
+    {
+     "id": "right",
+     "a": [
+      13.1,
+      0
+     ],
+     "b": [
+      13.1,
+      8.5
+     ],
+     "material": "paint_ivory"
+    },
+    {
+     "id": "passage_rooms",
+     "a": [
+      0,
+      2
+     ],
+     "b": [
+      8.6,
+      2
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "rooms_corridor",
+     "a": [
+      0,
+      7
+     ],
+     "b": [
+      8.6,
+      7
+     ],
+     "material": "paint_ivory"
+    },
+    {
+     "id": "bed2_living",
+     "a": [
+      8.6,
+      2
+     ],
+     "b": [
+      8.6,
+      7
+     ],
+     "material": "paint_ivory"
+    },
+    {
+     "id": "bed1_wc_front",
+     "a": [
+      3.5,
+      2
+     ],
+     "b": [
+      3.5,
+      3.7
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "bed1_wc_back",
+     "a": [
+      3.5,
+      5.3
+     ],
+     "b": [
+      3.5,
+      7
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "wc_bed2_front",
+     "a": [
+      5.1,
+      2
+     ],
+     "b": [
+      5.1,
+      3.7
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "wc_bed2_back",
+     "a": [
+      5.1,
+      5.3
+     ],
+     "b": [
+      5.1,
+      7
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "wc_closet_front",
+     "a": [
+      3.5,
+      3.7
+     ],
+     "b": [
+      5.1,
+      3.7
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "wc_closet_back",
+     "a": [
+      3.5,
+      5.3
+     ],
+     "b": [
+      5.1,
+      5.3
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "closet_divider",
+     "a": [
+      4.3,
+      3.7
+     ],
+     "b": [
+      4.3,
+      5.3
+     ],
+     "kind": "interior",
+     "material": "paint_ivory"
+    },
+    {
+     "id": "corridor_living",
+     "a": [
+      8.6,
+      7.0
+     ],
+     "b": [
+      8.6,
+      8.5
+     ],
+     "material": "paint_ivory"
+    }
+   ],
+   "openings": [
+    {
+     "wall": "front",
+     "kind": "window",
+     "at": 0.75,
+     "width": 3.0,
+     "sill": 0.5,
+     "height": 2.2,
+     "mullions": 3,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "front",
+     "kind": "window",
+     "at": 4.95,
+     "width": 3.0,
+     "sill": 0.5,
+     "height": 2.2,
+     "mullions": 3,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "front",
+     "kind": "glass_door",
+     "at": 9.35,
+     "width": 3.0,
+     "height": 2.7,
+     "mullions": 2,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "left",
+     "kind": "opening",
+     "at": 7.15,
+     "width": 1.2,
+     "height": 2.6,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "right",
+     "kind": "window",
+     "at": 0.25,
+     "width": 1.2,
+     "sill": 0.45,
+     "height": 2.4,
+     "mullions": 1,
+     "transoms": 2,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "right",
+     "kind": "window",
+     "at": 1.6,
+     "width": 1.2,
+     "sill": 0.45,
+     "height": 2.4,
+     "mullions": 1,
+     "transoms": 2,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "right",
+     "kind": "window",
+     "at": 2.95,
+     "width": 1.2,
+     "sill": 0.45,
+     "height": 2.4,
+     "mullions": 1,
+     "transoms": 2,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "right",
+     "kind": "window",
+     "at": 6.65,
+     "width": 1.5,
+     "sill": 1.0,
+     "height": 1.45,
+     "mullions": 1,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "rooms_corridor",
+     "kind": "glass_door",
+     "at": 0.15,
+     "width": 3.25,
+     "height": 2.7,
+     "mullions": 2,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "rooms_corridor",
+     "kind": "glass_door",
+     "at": 5.2,
+     "width": 3.3,
+     "height": 2.7,
+     "mullions": 2,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "passage_rooms",
+     "kind": "sliding_door",
+     "at": 2.35,
+     "width": 0.95,
+     "slide": "left",
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "passage_rooms",
+     "kind": "sliding_door",
+     "at": 5.4,
+     "width": 0.95,
+     "slide": "right",
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "bed1_wc_back",
+     "kind": "door",
+     "at": 0.9,
+     "width": 0.7,
+     "swing": "right",
+     "flip": true,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "wc_bed2_front",
+     "kind": "door",
+     "at": 0.1,
+     "width": 0.7,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "left",
+     "kind": "glass_door",
+     "at": 0.3,
+     "width": 1.4,
+     "height": 2.7,
+     "mullions": 1,
+     "frame_material": "metal_dark"
+    },
+    {
+     "wall": "corridor_living",
+     "kind": "glass_door",
+     "at": 0.05,
+     "width": 1.4,
+     "height": 2.7,
+     "mullions": 1,
+     "frame_material": "metal_dark"
+    }
+   ],
+   "props": [
+    {
+     "name": "desk1",
+     "label": "Bàn làm việc",
+     "rect": [
+      0.6,
+      5.7,
+      0.6,
+      1.2
+     ],
+     "h": 0.75,
+     "material": "wood_walnut",
+     "ai": "work desk",
+     "finish": "dark walnut"
+    },
+    {
+     "name": "chair1",
+     "rect": [
+      0.1,
+      6.1,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "desk chair",
+     "finish": "cream fabric seat, black metal frame"
+    },
+    {
+     "name": "bed1",
+     "label": "Giường 1.8×2.0",
+     "rect": [
+      0.1,
+      3.2,
+      2.0,
+      1.8
+     ],
+     "h": 0.5,
+     "material": "fabric_cream",
+     "ai": "double bed 1.8 × 2.0 m",
+     "finish": "low upholstered bed in cream fabric, white and beige bedding, cognac throw"
+    },
+    {
+     "name": "nightstand1",
+     "rect": [
+      0.1,
+      2.65,
+      0.45,
+      0.45
+     ],
+     "h": 0.5,
+     "material": "wood_walnut",
+     "ai": "bedside table",
+     "finish": "dark walnut, brushed brass lamp"
+    },
+    {
+     "name": "desk2",
+     "label": "Bàn làm việc",
+     "rect": [
+      5.7,
+      5.7,
+      0.6,
+      1.2
+     ],
+     "h": 0.75,
+     "material": "wood_walnut",
+     "ai": "work desk",
+     "finish": "dark walnut"
+    },
+    {
+     "name": "chair2",
+     "rect": [
+      5.2,
+      6.1,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "desk chair",
+     "finish": "cream fabric seat, black metal frame"
+    },
+    {
+     "name": "bed2",
+     "label": "Giường 1.8×2.0",
+     "rect": [
+      6.5,
+      3.2,
+      2.0,
+      1.8
+     ],
+     "h": 0.5,
+     "material": "fabric_cream",
+     "ai": "double bed 1.8 × 2.0 m",
+     "finish": "low upholstered bed in cream fabric, white and beige bedding, cognac throw"
+    },
+    {
+     "name": "nightstand2",
+     "rect": [
+      8.05,
+      2.65,
+      0.45,
+      0.45
+     ],
+     "h": 0.5,
+     "material": "wood_walnut",
+     "ai": "bedside table",
+     "finish": "dark walnut, brushed brass lamp"
+    },
+    {
+     "name": "plant_1",
+     "rect": [
+      1.0,
+      8.05,
+      0.4,
+      0.4
+     ],
+     "h": 1.2,
+     "material": "plant",
+     "ai": "tall plant in a planter"
+    },
+    {
+     "name": "plant_2",
+     "rect": [
+      3.0,
+      8.05,
+      0.4,
+      0.4
+     ],
+     "h": 0.9,
+     "material": "plant",
+     "ai": "tall plant in a planter"
+    },
+    {
+     "name": "plant_3",
+     "rect": [
+      5.9,
+      8.05,
+      0.4,
+      0.4
+     ],
+     "h": 1.4,
+     "material": "plant",
+     "ai": "tall plant in a planter"
+    },
+    {
+     "name": "entry_step_low",
+     "rect": [
+      9.35,
+      -1.0,
+      3.0,
+      0.5
+     ],
+     "z": -0.46,
+     "h": 0.15,
+     "material": "marble_white",
+     "ai": "entrance step",
+     "finish": "light grey stone"
+    },
+    {
+     "name": "entry_step_high",
+     "rect": [
+      9.35,
+      -0.5,
+      3.0,
+      0.5
+     ],
+     "z": -0.46,
+     "h": 0.3,
+     "material": "marble_white",
+     "ai": "entrance step",
+     "finish": "light grey stone"
+    },
+    {
+     "name": "tv_wall",
+     "rect": [
+      8.7,
+      2.0,
+      0.04,
+      1.5
+     ],
+     "h": 2.9,
+     "material": "marble_white",
+     "ai": "TV feature wall panel",
+     "finish": "glossy ivory porcelain slab, flanked by dark walnut slat panels"
+    },
+    {
+     "name": "tv_console",
+     "rect": [
+      8.74,
+      2.05,
+      0.4,
+      1.4
+     ],
+     "z": 0.3,
+     "h": 0.3,
+     "material": "wood_walnut",
+     "label": "Kệ TV",
+     "ai": "floating TV console",
+     "finish": "matte charcoal grey handleless drawers with a grey-veined marble top"
+    },
+    {
+     "name": "tv_screen",
+     "rect": [
+      8.74,
+      2.15,
+      0.04,
+      1.25
+     ],
+     "z": 1.0,
+     "h": 0.72,
+     "material": "tv_black",
+     "ai": "wall-mounted TV"
+    },
+    {
+     "name": "headboard1",
+     "rect": [
+      0.1,
+      2.9,
+      0.06,
+      2.4
+     ],
+     "h": 1.3,
+     "material": "wood_walnut",
+     "ai": "bed headboard wall panel",
+     "finish": "dark walnut slat panel wall with a hidden warm LED strip on top"
+    },
+    {
+     "name": "headboard2",
+     "rect": [
+      8.44,
+      2.9,
+      0.06,
+      2.4
+     ],
+     "h": 1.3,
+     "material": "wood_walnut",
+     "ai": "bed headboard wall panel",
+     "finish": "dark walnut slat panel wall with a hidden warm LED strip on top"
+    },
+    {
+     "name": "sofa_long",
+     "label": "Sofa chữ L",
+     "rect": [
+      12.15,
+      1.45,
+      0.85,
+      2.0
+     ],
+     "h": 0.42,
+     "material": "leather_champagne",
+     "sub": "2.0 × 0.85 m",
+     "ai": "L-shaped sofa, long side (back against the windows)",
+     "finish": "channel-tufted cream fabric sofa, low walnut plinth, cognac and houndstooth cushions"
+    },
+    {
+     "name": "sofa_long_back",
+     "rect": [
+      12.8,
+      1.45,
+      0.2,
+      2.0
+     ],
+     "h": 0.8,
+     "material": "leather_champagne"
+    },
+    {
+     "name": "sofa_chaise",
+     "rect": [
+      11.0,
+      3.45,
+      1.15,
+      0.85
+     ],
+     "h": 0.42,
+     "material": "leather_champagne",
+     "label": null,
+     "ai": "L-shaped sofa, short side",
+     "schedule": "Sofa chữ L (cạnh ngắn)",
+     "finish": "same cream channel-tufted fabric as the long side (one continuous L-shaped sofa)"
+    },
+    {
+     "name": "sofa_chaise_back",
+     "rect": [
+      11.0,
+      4.12,
+      1.15,
+      0.18
+     ],
+     "h": 0.65,
+     "material": "leather_champagne"
+    },
+    {
+     "name": "coffee_table",
+     "rect": [
+      10.95,
+      1.85,
+      0.8,
+      1.2
+     ],
+     "h": 0.38,
+     "material": "marble_white",
+     "ai": "coffee table",
+     "finish": "rounded rectangular dark walnut coffee table with a smoked bronze glass top"
+    },
+    {
+     "name": "kitchen_back",
+     "label": "Bếp",
+     "rect": [
+      10.0,
+      7.8,
+      3.0,
+      0.6
+     ],
+     "h": 0.9,
+     "material": "cabinet_white",
+     "sub": "3.0 × 0.6 m",
+     "ai": "kitchen base cabinets with worktop and cooktop along the back wall, 0.9 m high (upper wall cabinets hang above them; no floor-to-ceiling tall cabinets)",
+     "finish": "matte charcoal grey handleless fronts, grey-veined marble worktop and backsplash, black induction cooktop"
+    },
+    {
+     "name": "kitchen_upper",
+     "label": "Tủ bếp trên",
+     "rect": [
+      10.0,
+      8.15,
+      3.0,
+      0.35
+     ],
+     "z": 1.5,
+     "h": 0.9,
+     "material": "cabinet_white",
+     "ai": "upper wall cabinets above the cooktop run along the back wall, handleless, 0.35 m deep, from 1.5 m to 2.4 m above the floor, with an integrated range hood",
+     "finish": "glossy warm ivory handleless doors with a hidden warm LED strip underneath"
+    },
+    {
+     "name": "kitchen_side",
+     "rect": [
+      12.4,
+      6.6,
+      0.6,
+      1.2
+     ],
+     "h": 0.9,
+     "material": "cabinet_white",
+     "label": "Chậu rửa",
+     "sub": "1.2 × 0.6 m",
+     "ai": "kitchen base cabinet with the sink, under the window",
+     "finish": "same matte charcoal grey fronts and grey marble worktop, black undermount sink, matte black tap"
+    },
+    {
+     "name": "kitchen_peninsula",
+     "label": "Bệ bếp + tủ rượu",
+     "sub": "2.0 × 0.6 m",
+     "rect": [
+      11.0,
+      4.8,
+      2.0,
+      0.6
+     ],
+     "h": 0.9,
+     "material": "wood_walnut",
+     "ai": "kitchen peninsula / wine bar counter",
+     "finish": "dark walnut base with a grey-veined marble top"
+    },
+    {
+     "name": "glass_rack",
+     "rect": [
+      11.05,
+      4.88,
+      1.9,
+      0.44
+     ],
+     "z": 2.0,
+     "h": 0.3,
+     "material": "wood_walnut",
+     "plan": false,
+     "ai": "open wooden wine-glass rack hung from the ceiling, wine glasses hanging under it (not a range hood)",
+     "label": "Giá ly treo",
+     "finish": "dark walnut frame, rows of clear wine glasses hanging upside down"
+    },
+    {
+     "name": "glass_rack_rod1",
+     "rect": [
+      11.15,
+      5.08,
+      0.03,
+      0.03
+     ],
+     "z": 2.3,
+     "h": 0.9,
+     "material": "wood_walnut",
+     "plan": false
+    },
+    {
+     "name": "glass_rack_rod2",
+     "rect": [
+      12.82,
+      5.08,
+      0.03,
+      0.03
+     ],
+     "z": 2.3,
+     "h": 0.9,
+     "material": "wood_walnut",
+     "plan": false
+    },
+    {
+     "name": "fridge",
+     "label": "Tủ lạnh",
+     "sub": "0.7 × 0.7",
+     "rect": [
+      12.3,
+      5.9,
+      0.7,
+      0.7
+     ],
+     "h": 1.8,
+     "material": "metal_light",
+     "ai": "refrigerator",
+     "finish": "built-in look, matte black glass doors, flush with the cabinets"
+    },
+    {
+     "name": "dining_table",
+     "label": "Bàn ăn",
+     "sub": "1.6 × 0.8 m · 8 chỗ",
+     "rect": [
+      9.25,
+      5.95,
+      1.6,
+      0.8
+     ],
+     "h": 0.75,
+     "material": "wood_walnut",
+     "ai": "dining table for 8",
+     "finish": "dark walnut table with rounded corners"
+    },
+    {
+     "name": "dining_chair1",
+     "rect": [
+      9.3,
+      5.45,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "dining_chair2",
+     "rect": [
+      9.825,
+      5.45,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "dining_chair3",
+     "rect": [
+      10.35,
+      5.45,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "dining_chair4",
+     "rect": [
+      9.3,
+      6.8,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "dining_chair5",
+     "rect": [
+      9.825,
+      6.8,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "dining_chair6",
+     "rect": [
+      10.35,
+      6.8,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "dining_chair7",
+     "rect": [
+      8.75,
+      6.125,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "dining_chair8",
+     "rect": [
+      10.9,
+      6.125,
+      0.45,
+      0.45
+     ],
+     "h": 0.45,
+     "material": "leather_champagne",
+     "ai": "dining chair",
+     "finish": "cream fabric seat and back, slim walnut legs"
+    },
+    {
+     "name": "corner_cabinet",
+     "label": "Tủ gỗ",
+     "sub": "0.85×0.85",
+     "rect": [
+      12.15,
+      3.45,
+      0.85,
+      0.85
+     ],
+     "h": 0.65,
+     "material": "wood_walnut",
+     "ai": "low wooden corner cabinet in the sofa corner",
+     "finish": "dark walnut, with a brushed brass table lamp with a white shade on top"
+    },
+    {
+     "name": "closet1",
+     "rect": [
+      3.58,
+      3.75,
+      0.68,
+      1.5
+     ],
+     "h": 3.0,
+     "material": "cabinet_white",
+     "label": "Tủ cửa kéo",
+     "ai": "built-in wardrobe almost the full height of the wall, 1.5 m wide, with SLIDING doors",
+     "finish": "two wide sliding doors 3 m tall, warm ivory lacquer with slim matte black aluminium edge frames and recessed vertical handles, overlapping on two tracks"
+    },
+    {
+     "name": "closet_leaf1_a",
+     "rect": [
+      3.47,
+      3.75,
+      0.03,
+      0.77
+     ],
+     "h": 3.0,
+     "material": "cabinet_white",
+     "plan": false
+    },
+    {
+     "name": "closet_leaf1_b",
+     "rect": [
+      3.505,
+      4.48,
+      0.03,
+      0.77
+     ],
+     "h": 3.0,
+     "material": "cabinet_white",
+     "plan": false
+    },
+    {
+     "name": "closet_edge1_0",
+     "rect": [
+      3.455,
+      3.75,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_edge1_1",
+     "rect": [
+      3.455,
+      4.49,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_edge1_2",
+     "rect": [
+      3.49,
+      4.48,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_edge1_3",
+     "rect": [
+      3.49,
+      5.22,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_track1",
+     "rect": [
+      3.455,
+      3.75,
+      0.09,
+      1.5
+     ],
+     "h": 0.04,
+     "material": "metal_dark",
+     "z": 3.0,
+     "plan": false
+    },
+    {
+     "name": "closet_top1",
+     "rect": [
+      3.47,
+      3.75,
+      0.06,
+      1.5
+     ],
+     "h": 0.16,
+     "material": "paint_ivory",
+     "z": 3.04,
+     "plan": false
+    },
+    {
+     "name": "closet2",
+     "rect": [
+      4.34,
+      3.75,
+      0.68,
+      1.5
+     ],
+     "h": 3.0,
+     "material": "cabinet_white",
+     "label": "Tủ cửa kéo",
+     "ai": "built-in wardrobe almost the full height of the wall, 1.5 m wide, with SLIDING doors",
+     "finish": "two wide sliding doors 3 m tall, warm ivory lacquer with slim matte black aluminium edge frames and recessed vertical handles, overlapping on two tracks"
+    },
+    {
+     "name": "closet_leaf2_a",
+     "rect": [
+      5.1,
+      3.75,
+      0.03,
+      0.77
+     ],
+     "h": 3.0,
+     "material": "cabinet_white",
+     "plan": false
+    },
+    {
+     "name": "closet_leaf2_b",
+     "rect": [
+      5.065,
+      4.48,
+      0.03,
+      0.77
+     ],
+     "h": 3.0,
+     "material": "cabinet_white",
+     "plan": false
+    },
+    {
+     "name": "closet_edge2_0",
+     "rect": [
+      5.13,
+      3.75,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_edge2_1",
+     "rect": [
+      5.13,
+      4.49,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_edge2_2",
+     "rect": [
+      5.095,
+      4.48,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_edge2_3",
+     "rect": [
+      5.095,
+      5.22,
+      0.015,
+      0.03
+     ],
+     "h": 3.0,
+     "material": "metal_dark",
+     "plan": false
+    },
+    {
+     "name": "closet_track2",
+     "rect": [
+      5.055,
+      3.75,
+      0.09,
+      1.5
+     ],
+     "h": 0.04,
+     "material": "metal_dark",
+     "z": 3.0,
+     "plan": false
+    },
+    {
+     "name": "closet_top2",
+     "rect": [
+      5.07,
+      3.75,
+      0.06,
+      1.5
+     ],
+     "h": 0.16,
+     "material": "paint_ivory",
+     "z": 3.04,
+     "plan": false
+    },
+    {
+     "name": "toilet_tank2",
+     "rect": [
+      3.72,
+      3.46,
+      0.4,
+      0.19
+     ],
+     "h": 0.8,
+     "material": "ceramic",
+     "label": null
+    },
+    {
+     "name": "toilet2",
+     "rect": [
+      3.73,
+      2.95,
+      0.38,
+      0.55
+     ],
+     "h": 0.42,
+     "material": "ceramic",
+     "shape": "round",
+     "schedule": "Bồn cầu",
+     "ai": "toilet against the wardrobe wall"
+    },
+    {
+     "name": "vanity2",
+     "rect": [
+      4.43,
+      3.24,
+      0.6,
+      0.41
+     ],
+     "h": 0.33,
+     "material": "wood_walnut",
+     "z": 0.5,
+     "schedule": "Tủ lavabo",
+     "ai": "wall-hung vanity cabinet",
+     "finish": "dark walnut with a grey-veined marble top"
+    },
+    {
+     "name": "basin2",
+     "rect": [
+      4.53,
+      3.27,
+      0.4,
+      0.33
+     ],
+     "h": 0.13,
+     "material": "ceramic",
+     "z": 0.83,
+     "shape": "round",
+     "ai": "round white countertop washbasin"
+    },
+    {
+     "name": "tap2",
+     "rect": [
+      4.71,
+      3.58,
+      0.04,
+      0.04
+     ],
+     "h": 0.28,
+     "material": "metal_dark",
+     "z": 0.83,
+     "plan": false
+    },
+    {
+     "name": "mirror_cab2",
+     "rect": [
+      4.43,
+      3.5,
+      0.6,
+      0.15
+     ],
+     "h": 0.7,
+     "material": "cabinet_white",
+     "z": 1.35,
+     "schedule": "Tủ gương treo",
+     "ai": "wall-hung mirror cabinet above the washbasin"
+    },
+    {
+     "name": "shower_screen2",
+     "rect": [
+      4.3,
+      2.05,
+      0.02,
+      0.75
+     ],
+     "h": 2.0,
+     "material": "glass",
+     "schedule": "Vách kính tắm",
+     "ai": "fixed clear glass shower screen",
+     "plan": false
+    },
+    {
+     "name": "shower_pipe2",
+     "rect": [
+      3.55,
+      2.45,
+      0.03,
+      0.03
+     ],
+     "h": 1.2,
+     "material": "metal_dark",
+     "z": 1.0,
+     "plan": false
+    },
+    {
+     "name": "shower_mixer2",
+     "rect": [
+      3.55,
+      2.4,
+      0.08,
+      0.14
+     ],
+     "h": 0.08,
+     "material": "metal_dark",
+     "z": 1.0,
+     "plan": false
+    },
+    {
+     "name": "shower_head2",
+     "rect": [
+      3.56,
+      2.34,
+      0.26,
+      0.26
+     ],
+     "h": 0.03,
+     "material": "metal_dark",
+     "z": 2.18,
+     "shape": "round",
+     "schedule": "Vòi sen",
+     "ai": "matte black rain shower head on the side wall",
+     "plan": false
+    },
+    {
+     "name": "toilet_tank1",
+     "rect": [
+      4.48,
+      5.35,
+      0.4,
+      0.19
+     ],
+     "h": 0.8,
+     "material": "ceramic",
+     "label": null
+    },
+    {
+     "name": "toilet1",
+     "rect": [
+      4.49,
+      5.5,
+      0.38,
+      0.55
+     ],
+     "h": 0.42,
+     "material": "ceramic",
+     "shape": "round",
+     "schedule": "Bồn cầu",
+     "ai": "toilet against the wardrobe wall"
+    },
+    {
+     "name": "vanity1",
+     "rect": [
+      3.57,
+      5.35,
+      0.6,
+      0.41
+     ],
+     "h": 0.33,
+     "material": "wood_walnut",
+     "z": 0.5,
+     "schedule": "Tủ lavabo",
+     "ai": "wall-hung vanity cabinet",
+     "finish": "dark walnut with a grey-veined marble top"
+    },
+    {
+     "name": "basin1",
+     "rect": [
+      3.67,
+      5.4,
+      0.4,
+      0.33
+     ],
+     "h": 0.13,
+     "material": "ceramic",
+     "z": 0.83,
+     "shape": "round",
+     "ai": "round white countertop washbasin"
+    },
+    {
+     "name": "tap1",
+     "rect": [
+      3.85,
+      5.38,
+      0.04,
+      0.04
+     ],
+     "h": 0.28,
+     "material": "metal_dark",
+     "z": 0.83,
+     "plan": false
+    },
+    {
+     "name": "mirror_cab1",
+     "rect": [
+      3.57,
+      5.35,
+      0.6,
+      0.15
+     ],
+     "h": 0.7,
+     "material": "cabinet_white",
+     "z": 1.35,
+     "schedule": "Tủ gương treo",
+     "ai": "wall-hung mirror cabinet above the washbasin"
+    },
+    {
+     "name": "shower_screen1",
+     "rect": [
+      4.28,
+      6.2,
+      0.02,
+      0.75
+     ],
+     "h": 2.0,
+     "material": "glass",
+     "schedule": "Vách kính tắm",
+     "ai": "fixed clear glass shower screen",
+     "plan": false
+    },
+    {
+     "name": "shower_pipe1",
+     "rect": [
+      5.02,
+      6.52,
+      0.03,
+      0.03
+     ],
+     "h": 1.2,
+     "material": "metal_dark",
+     "z": 1.0,
+     "plan": false
+    },
+    {
+     "name": "shower_mixer1",
+     "rect": [
+      4.97,
+      6.46,
+      0.08,
+      0.14
+     ],
+     "h": 0.08,
+     "material": "metal_dark",
+     "z": 1.0,
+     "plan": false
+    },
+    {
+     "name": "shower_head1",
+     "rect": [
+      4.78,
+      6.4,
+      0.26,
+      0.26
+     ],
+     "h": 0.03,
+     "material": "metal_dark",
+     "z": 2.18,
+     "shape": "round",
+     "schedule": "Vòi sen",
+     "ai": "matte black rain shower head on the side wall",
+     "plan": false
+    },
+    {
+     "name": "sink_basin",
+     "rect": [
+      12.47,
+      6.95,
+      0.42,
+      0.6
+     ],
+     "h": 0.012,
+     "material": "metal_dark",
+     "z": 0.9,
+     "plan": false,
+     "ai": "black undermount kitchen sink, directly under the window"
+    },
+    {
+     "name": "sink_tap",
+     "rect": [
+      12.93,
+      7.23,
+      0.04,
+      0.04
+     ],
+     "h": 0.34,
+     "material": "metal_dark",
+     "z": 0.9,
+     "plan": false,
+     "ai": "matte black gooseneck kitchen tap under the window"
+    },
+    {
+     "name": "sink_spout",
+     "rect": [
+      12.72,
+      7.23,
+      0.25,
+      0.04
+     ],
+     "h": 0.03,
+     "material": "metal_dark",
+     "z": 1.21,
+     "plan": false
+    },
+    {
+     "name": "cooktop",
+     "rect": [
+      10.7,
+      7.9,
+      0.65,
+      0.45
+     ],
+     "h": 0.012,
+     "material": "tv_black",
+     "z": 0.9,
+     "plan": false,
+     "ai": "black induction cooktop on the back wall run"
+    }
+   ],
+   "slab_material": "stone_split"
+  }
+ ],
+ "roof": {
+  "kind": "hip",
+  "pitch_deg": 25,
+  "material": "roof_tile",
+  "fascia_material": "paint_ivory",
+  "parts": [
+   {
+    "footprint": [
+     0,
+     0,
+     8.6,
+     7.0
+    ],
+    "overhang": {
+     "front": 0.9,
+     "left": 0.9,
+     "back": 0.3,
+     "right": 1.4
+    }
+   },
+   {
+    "footprint": [
+     8.6,
+     0,
+     4.5,
+     8.5
+    ],
+    "overhang": {
+     "front": 0.9,
+     "right": 0.9,
+     "back": 0.6,
+     "left": 0.3
+    }
+   }
+  ],
+  "ai": "two joined hip roofs forming an L, dark navy FLAT roof tiles (not asphalt shingles), white fascia"
+ },
+ "site": {
+  "street": false,
+  "ground_material": "gravel",
+  "context": [
+   {
+    "id": "yard",
+    "name": "Sân trống",
+    "note": "để trống",
+    "rect": [
+     -3.9,
+     0.0,
+     3.4,
+     8.5
+    ],
+    "h": 0,
+    "material": "grass",
+    "ai": "empty grass yard"
+   },
+   {
+    "id": "ancestor",
+    "name": "Nhà thờ (hiện có)",
+    "note": "không thuộc phạm vi thiết kế",
+    "rect": [
+     -3.9,
+     -4.8,
+     3.4,
+     4.3
+    ],
+    "h": 3.2,
+    "roof": "hip",
+    "material": "plaster_neighbor",
+    "ai": "small existing single-storey old house with a hip roof"
+   }
+  ]
+ },
+ "render": {
+  "resolution": [
+   1920,
+   1080
+  ],
+  "sun": {
+   "azimuth": 0,
+   "elevation": 70
+  },
+  "exposure": -0.6
+ },
+ "cameras": [
+  {
+   "id": "v00-exterior",
+   "lens": 28,
+   "from": [
+    17.5,
+    -8.0,
+    1.7
+   ],
+   "to": [
+    8.0,
+    3.5,
+    2.0
+   ],
+   "shot": "Mặt tiền 3/4: mái ngói xanh than, tường trắng ngà, chân đá chẻ"
+  },
+  {
+   "id": "v01-living",
+   "lens": 20,
+   "from": [
+    9.2,
+    0.6,
+    2.0
+   ],
+   "to": [
+    12.9,
+    3.4,
+    1.65
+   ],
+   "shot": "Phòng khách: sofa sát dãy cửa sổ kính chia ô"
+  },
+  {
+   "id": "v02-corridor",
+   "lens": 18,
+   "from": [
+    12.9,
+    7.45,
+    2.05
+   ],
+   "to": [
+    0,
+    7.9,
+    1.65
+   ],
+   "shot": "Hành lang vườn lộ thiên, nắng từ trời rọi xuống rồi vào phòng ngủ qua vách kính"
+  },
+  {
+   "id": "v03-bedroom",
+   "lens": 18,
+   "from": [
+    1.0,
+    2.4,
+    2.0
+   ],
+   "to": [
+    1.4,
+    7.0,
+    1.55
+   ],
+   "shot": "Phòng ngủ 1: vách kính full tường ra hành lang vườn, bàn làm việc sát kính"
+  },
+  {
+   "id": "v04-passage",
+   "lens": 20,
+   "from": [
+    9.8,
+    1.0,
+    2.0
+   ],
+   "to": [
+    0,
+    1.0,
+    1.75
+   ],
+   "shot": "Lối đi nội bộ từ phòng khách vào hai phòng ngủ"
+  },
+  {
+   "id": "v05-tv-dining",
+   "lens": 18,
+   "from": [
+    12.05,
+    2.6,
+    2.0
+   ],
+   "to": [
+    8.7,
+    3.0,
+    1.75
+   ],
+   "shot": "Tường TV marble + lam gỗ óc chó, vách lam ngăn khu ăn"
+  },
+  {
+   "id": "s01-facade",
+   "lens": 28,
+   "from": [
+    17.0,
+    -9.0,
+    1.7
+   ],
+   "to": [
+    8.0,
+    3.5,
+    2.0
+   ],
+   "shot": "Tiến chậm về phía mặt tiền"
+  },
+  {
+   "id": "s02-entry",
+   "lens": 24,
+   "from": [
+    10.85,
+    -2.8,
+    2.0
+   ],
+   "to": [
+    10.85,
+    4.0,
+    1.9
+   ],
+   "shot": "Đi lên tam cấp tới cửa kính chính"
+  },
+  {
+   "id": "s03-living",
+   "lens": 20,
+   "from": [
+    9.4,
+    0.6,
+    2.0
+   ],
+   "to": [
+    12.8,
+    3.4,
+    1.5
+   ],
+   "shot": "Vào phòng khách: sofa chữ L và dãy cửa sổ",
+   "ai_notes": [
+    "Upper cabinets hang from 1.5 m to 2.4 m above the floor; about 0.8 m of plain wall stays visible above them up to the 3.2 m ceiling.",
+    "KITCHEN SINK: the sink and its tap are ONLY on the short counter directly UNDER THE WINDOW in the right-hand end wall. The long back wall counter has only the black cooktop: draw no sink and no tap there."
+   ]
+  },
+  {
+   "id": "s03b-living-out",
+   "lens": 20,
+   "from": [
+    10.6,
+    5.1,
+    2.0
+   ],
+   "to": [
+    11.0,
+    0.0,
+    1.4
+   ],
+   "shot": "Từ trong phòng khách nhìn ra cửa kính chính: tường TV bên trái, sofa chữ L bên phải, sân trước ngoài kính"
+  },
+  {
+   "id": "s04-tv-dining",
+   "lens": 20,
+   "from": [
+    12.3,
+    1.0,
+    2.0
+   ],
+   "to": [
+    8.7,
+    3.6,
+    1.6
+   ],
+   "shot": "Từ sofa nhìn tường TV, khu ăn 8 người phía sau",
+   "ai_notes": [
+    "KITCHEN SINK: the sink and its tap are ONLY on the short counter directly UNDER THE WINDOW in the right-hand end wall. The long back wall counter has only the black cooktop: draw no sink and no tap there."
+   ]
+  },
+  {
+   "id": "s04b-kitchen-dining",
+   "lens": 20,
+   "from": [
+    9.25,
+    3.1,
+    2.0
+   ],
+   "to": [
+    11.5,
+    7.9,
+    1.3
+   ],
+   "shot": "Khu bàn ăn 8 người và bếp chữ U: bệ bếp + quầy rượu, tủ lạnh, chậu rửa dưới cửa sổ, tủ bếp tường sau",
+   "ai_notes": [
+    "The far wall has only the kitchen cabinets and one window; there is no door in the far wall. The only door is the narrow glass door in the LEFT side wall, seen at a steep angle at the left edge.",
+    "Upper cabinets hang from 1.5 m to 2.4 m above the floor; about 0.8 m of plain wall stays visible above them up to the 3.2 m ceiling.",
+    "KITCHEN SINK: the sink and its tap are ONLY on the short counter directly UNDER THE WINDOW in the right-hand end wall. The long back wall counter has only the black cooktop: draw no sink and no tap there."
+   ]
+  },
+  {
+   "id": "s05-passage",
+   "lens": 20,
+   "from": [
+    9.4,
+    1.0,
+    2.0
+   ],
+   "to": [
+    0,
+    1.0,
+    1.85
+   ],
+   "shot": "Đi dọc lối đi nội bộ, vách kính bên trái"
+  },
+  {
+   "id": "s06-bedroom",
+   "lens": 20,
+   "from": [
+    2.8,
+    2.4,
+    2.0
+   ],
+   "to": [
+    1.2,
+    7.0,
+    1.6
+   ],
+   "shot": "Vào phòng ngủ 1, nhìn ra vách kính hành lang vườn"
+  },
+  {
+   "id": "s07-corridor",
+   "lens": 20,
+   "from": [
+    8.3,
+    7.45,
+    2.0
+   ],
+   "to": [
+    0,
+    7.6,
+    1.6
+   ],
+   "shot": "Đi dọc hành lang vườn lộ thiên, nắng từ trời"
+  },
+  {
+   "id": "s08-aerial",
+   "lens": 28,
+   "from": [
+    20.0,
+    -10.0,
+    12.0
+   ],
+   "to": [
+    6.5,
+    4.2,
+    1.5
+   ],
+   "shot": "Quay vòng toàn cảnh từ trên cao"
+  },
+  {
+   "id": "s09-overview-out",
+   "lens": 20,
+   "from": [
+    9.4,
+    8.25,
+    2.0
+   ],
+   "to": [
+    11.0,
+    0.0,
+    1.85
+   ],
+   "shot": "Toàn cảnh từ cuối khu bếp nhìn xuyên phòng khách ra cửa chính (từ trong ra ngoài)"
+  },
+  {
+   "id": "s10-passage-in",
+   "lens": 20,
+   "from": [
+    0.5,
+    1.0,
+    2.0
+   ],
+   "to": [
+    11.0,
+    1.7,
+    1.75
+   ],
+   "shot": "Từ cuối lối đi nội bộ (đầu phía phòng ngủ) nhìn dọc lối đi sang phòng khách",
+   "ai_notes": [
+    "The camera stands at the west end of a narrow 2 m wide hallway and looks east along it, 8.6 m long, toward the living room. It is a plain hallway: ivory walls, light grey marble-look floor, flat white ceiling with a recessed LED cove.",
+    "LEFT wall: two wooden-framed sliding doors into the bedrooms, the near one seen at a steep angle, the far one small in the distance. Do not add any other door or furniture on this wall.",
+    "RIGHT wall: the large black-framed 4-pane windows of the front wall with daylight and the front garden outside, plus a second window further on. Keep their count.",
+    "FAR END: the hallway opens into the living room. Only the two 2 x 3 grid windows in the far wall, a cream L-shaped sofa and a coffee table are visible there, small and in the distance. The TV wall, TV console and entrance steps are NOT visible from here: do not draw a TV, a console or steps.",
+    "Do not put furniture in the hallway itself, only a slim console is allowed nowhere: keep the floor clear."
+   ]
+  },
+  {
+   "id": "s11-sink-window",
+   "lens": 20,
+   "from": [
+    9.0,
+    7.75,
+    1.9
+   ],
+   "to": [
+    13.1,
+    7.2,
+    1.3
+   ],
+   "shot": "Từ cửa hành lang vườn lộ thiên nhìn vào bếp, về phía cửa sổ chỗ chậu rửa",
+   "ai_notes": [
+    "The camera stands in the doorway between the open-air garden corridor (behind the camera) and the living-kitchen room, looking east along the back of the kitchen toward the sink window in the right-hand end wall.",
+    "FAR WALL: the small 1.5 m wide window above the sink cabinet, window sill at 1.0 m, with garden light coming in; the grey sink base cabinet with marble worktop and matte black tap sits under it.",
+    "LEFT of the frame: the kitchen back wall run with base cabinets, cooktop and upper cabinets with range hood. Do not add doors on the far wall.",
+    "KITCHEN SINK: the sink and its tap are ONLY on the short counter directly UNDER THE WINDOW in the right-hand end wall. The long back wall counter has only the black cooktop: draw no sink and no tap there."
+   ]
+  },
+  {
+   "id": "s12-desk-wardrobe",
+   "lens": 18,
+   "from": [
+    0.5,
+    6.6,
+    1.95
+   ],
+   "to": [
+    3.1,
+    3.3,
+    1.55
+   ],
+   "shot": "Ngồi bàn làm việc nhìn ra cửa phòng ngủ: tủ âm tường cửa kéo bên trái"
+  },
+  {
+   "id": "s13-wc",
+   "lens": 50,
+   "from": [
+    2.7,
+    7.5,
+    7.0
+   ],
+   "to": [
+    4.32,
+    6.13,
+    0.7
+   ],
+   "section": 2.3,
+   "exposure": -0.2,
+   "shot": "Toàn cảnh phòng WC nhìn từ trên xuống (bỏ mái, cắt tường ở 2,3 m)"
+  }
+ ],
+ "facade_ai": "ivory white walls, dark split-stone base band along the whole front wall, black window frames",
+ "plan": {},
+ "design_ai": {
+  "interior": [
+   "Floors in the living room, kitchen, dining and hallway: large-format light grey marble-look porcelain tiles (120 × 60 cm) with soft white veining, satin finish. Bedrooms: wide-plank warm oak wood floor.",
+   "Walls: warm ivory white paint. Feature walls: glossy large-format ivory porcelain slabs with fine grey veining.",
+   "Accent: dark walnut vertical wood slat panels (narrow battens), used on the TV wall sides and behind the bed headboards.",
+   "Ceiling: flat white with a recessed perimeter tray and hidden warm LED cove light (3000 K), plus a few slim black recessed downlights. No chandeliers.",
+   "Every window and glass door has two curtain layers on a hidden ceiling track: charcoal grey linen drapes and white sheer curtains, pulled open to the sides.",
+   "Window and door frames: slim matte black aluminium.",
+   "Upholstery: cream / warm beige fabric; cushions in cognac-brown velvet and one black-and-white houndstooth.",
+   "Loose wood furniture: dark walnut with soft rounded edges. Stone tops: grey-veined marble.",
+   "Metal accents: matte black and a little brushed brass (wall sconces, handles, lamp bases).",
+   "Rugs: low-pile grey-beige striped rug. Art: large abstract canvases in gold, beige and black.",
+   "Mood: calm modern luxury, warm white light mixed with soft daylight from the windows, Vietnamese tropical townhouse, real-estate interior photography."
+  ],
+  "exterior": [
+   "Mood: soft late-afternoon daylight, clear sky, real-estate architectural photography.",
+   "Ground: light grey stone paving at the entrance, neat lawn and low tropical planting along the walls, no fence in the foreground.",
+   "Seen through the glass at dusk-level exposure: warm interior lighting of the same ivory, walnut and grey-marble interior."
+  ]
+ }
+}

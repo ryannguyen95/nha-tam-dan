@@ -425,7 +425,19 @@ class HouseBuilder:
                 self.import_model(p, e, coll, name)
                 continue
             z0 = e + 0.01 + p.get("z", 0.0)
-            rect_box(name, p["rect"], z0, z0 + p.get("h", 0.8), self.mats.get(p.get("material", "wood_light")), coll)
+            mat = self.mats.get(p.get("material", "wood_light"))
+            if p.get("shape") == "round":  # elliptical prism inscribed in rect (toilet bowl, basin, shower head)
+                x, y, w, d = p["rect"]
+                n = 32
+                ring = [(x + w / 2 + w / 2 * math.cos(2 * math.pi * i / n), y + d / 2 + d / 2 * math.sin(2 * math.pi * i / n))
+                        for i in range(n)]
+                z1 = z0 + p.get("h", 0.8)
+                verts = [(px, py, z0) for px, py in ring] + [(px, py, z1) for px, py in ring]
+                faces = [tuple(range(n - 1, -1, -1)), tuple(range(n, 2 * n))] + \
+                        [(i, (i + 1) % n, (i + 1) % n + n, i + n) for i in range(n)]
+                mesh_object(name, verts, faces, mat, coll)
+                continue
+            rect_box(name, p["rect"], z0, z0 + p.get("h", 0.8), mat, coll)
 
     def import_model(self, p, e, coll, name):
         path = p["path"] if os.path.isabs(p["path"]) else os.path.join(self.spec_dir, p["path"])
@@ -727,6 +739,22 @@ def is_interior(spec, builder, point):
     return False
 
 
+def section_at(z):
+    """Slice every mesh at height z and drop what is above (dollhouse views). Destructive: render these last."""
+    import bmesh
+    for o in [o for o in bpy.data.objects if o.type == "MESH" and not o.hide_render]:
+        bm = bmesh.new()
+        bm.from_mesh(o.data)
+        inv = o.matrix_world.inverted()
+        cut = bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=inv @ Vector((0, 0, z)),
+                                     plane_no=(inv.to_3x3() @ Vector((0, 0, 1))).normalized(), clear_outer=True)
+        edges = [g for g in cut["geom_cut"] if isinstance(g, bmesh.types.BMEdge)]
+        if edges:
+            bmesh.ops.holes_fill(bm, edges=edges)
+        bm.to_mesh(o.data)
+        bm.free()
+
+
 def render_to(path):
     scene = bpy.context.scene
     scene.render.filepath = path
@@ -763,12 +791,16 @@ def main():
     scene = bpy.context.scene
     if args.cameras != "none":
         wanted = list(cam_objs) if args.cameras == "all" else args.cameras.split(",")
+        wanted.sort(key=lambda c: "section" in cam_objs.get(c, (None, {}))[1])
         for cid in wanted:
             if cid not in cam_objs:
                 print(f"[warn] no camera '{cid}'")
                 continue
             obj, c = cam_objs[cid]
             scene.camera = obj
+            if "section" in c:  # height above the ground floor
+                builder.roof_coll.hide_render = True
+                section_at(spec["floors"][0]["_e"] + c["section"])
             base = spec.get("render", {}).get("exposure", 0.0)
             interior = is_interior(spec, builder, c["from"])
             default_boost = (2.5 if args.mode == "clay" else 1.0) if interior else 0.0

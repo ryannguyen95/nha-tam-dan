@@ -18,7 +18,7 @@ MAT_VN = {
     "stone_split": "Đá chẻ tối chân tường", "marble_white": "Marble trắng", "tile_marble_cream": "Gạch marble kem 120 × 60",
     "wood_walnut": "Gỗ óc chó", "wood_oak": "Sàn gỗ sồi", "tile_wc": "Gạch WC xám", "stone_outdoor": "Đá lát ngoài trời",
     "leather_champagne": "Bọc ghế màu champagne", "fabric_cream": "Vải bọc kem", "tv_black": "Màn hình TV",
-    "cabinet_white": "Tủ bếp trắng", "brass": "Đồng thau", "plant": "Cây xanh",
+    "cabinet_white": "Tủ bếp trắng", "brass": "Đồng thau", "ceramic": "Sứ vệ sinh trắng", "plant": "Cây xanh",
 }
 FLOOR_VN = {"tile_marble_cream": "Gạch marble kem", "wood_oak": "Sàn gỗ sồi", "tile_wc": "Gạch WC", "stone_outdoor": "Đá lát ngoài trời"}
 DESIGN_IN = [
@@ -170,7 +170,8 @@ def main():
     for f, t, d in [("_front.png", "Mặt tiền", "Nhìn thẳng vào mặt tiền: mái, cửa chính 3 tấm kính, hai cửa sổ."),
                     ("v00-exterior.png", "Góc 3/4", "Hình khối nhìn chéo từ ngoài sân."),
                     ("_aerial.png", "Toàn cảnh trên cao", "Mái chữ L, hành lang lộ thiên và vị trí so với sân trống."),
-                    ("cutaway-F1.png", "Cắt mái, nhìn mặt bằng", "Bóc mái để thấy bố trí phòng trong khối nhà.")]:
+                    ("cutaway-F1.png", "Cắt mái, nhìn mặt bằng", "Bóc mái để thấy bố trí phòng trong khối nhà."),
+                    ("wc-tu.png", "WC và tủ âm tường", "Cắt ngang tường để thấy thiết bị WC và tủ cửa kéo kề bên.")]:
         if (V / "04-massing" / f).exists():
             massing.append([jpg(V / "04-massing" / f, "khoi-" + Path(f).stem.strip("_") + ".jpg", 1600), t, d])
 

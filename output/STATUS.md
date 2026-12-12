@@ -1,6 +1,6 @@
 # Nhà Tam Dân — tiến độ thiết kế
 
-**Version hiện tại: version6**
+**Version hiện tại: version7**
 
 | Version | Ngày | Thay đổi |
 |---|---|---|
@@ -10,6 +10,7 @@
 | version4 | 2026-12-11 | Thêm góc bếp + bàn ăn (`s04b-kitchen-dining`). Bỏ video: mỗi góc 1 ảnh Blender + 1 ảnh AI, không còn khung đầu/cuối (xem `version4/CHANGES.md`) |
 | version5 | 2026-12-12 | Cửa chính 3 cánh rộng 3.0 m nằm giữa tường phòng khách, bỏ mảng ốp đá xám; 2 cửa kính lối đi thu còn 3.0 m, bậu cao 0.5 m; cửa sổ bếp to hơn + tủ bếp trên; mặt bằng có bảng cửa và bảng tủ (xem `version5/CHANGES.md`) |
 | version6 | 2026-12-12 | Thêm góc toàn cảnh từ cuối bếp ra cửa chính (`s09-overview-out`); skill thêm bước soi lỗi + kiểm tra đồng bộ giữa các view (xem `version6/CHANGES.md`) |
+| version7 | 2026-12-12 | Chậu rửa dưới cửa sổ; tủ âm tường cửa kéo rộng 1,6 m cao 3,0 m, WC 1,6 × 1,7 m bố trí theo bản phác; thêm góc bàn làm việc nhìn ra cửa (`s12`) và góc tổng quát WC (`s13`) (xem `version7/CHANGES.md`) |
 
 ## Các bước (version hiện tại)
 
@@ -17,12 +18,12 @@
 |---|---|---|---|---|
 | 1 | Brief | chờ chủ nhà | `version2/01-brief/brief.md` (còn 3 câu hỏi mở), `version2/01-brief/refs/` | |
 | 2 | Công năng & ý tưởng | chờ chủ nhà | theo `refs/layout-sketch-2.png` + `refs/bedroom-sketch.png` | |
-| 3 | Mặt bằng | chờ chủ nhà | `version6/03-floorplan/plan-F1.png`, `areas.md`, `version6/house.json` | v3 duyệt 2026-12-11; v5 đổi cửa mặt tiền |
-| 4 | Khối 3D (clay) | chờ chủ nhà | `version6/04-massing/` (cutaway, front, aerial, house.blend) | Mái chữ L ghép 2 mái 4 mái |
+| 3 | Mặt bằng | chờ chủ nhà | `version7/03-floorplan/plan-F1.png`, `areas.md`, `version7/house.json` | v7 đổi WC + tủ |
+| 4 | Khối 3D (clay) | chờ chủ nhà | `version7/04-massing/` (cutaway, front, aerial, house.blend) | Mái chữ L ghép 2 mái 4 mái |
 | 5 | Vật liệu & render | bỏ qua (chủ nhà quyết) | `version2/05-renders/` (materials.md, 8 ảnh) | Ngói xanh than, tường trắng ngà, chân đá chẻ; nội thất marble + gỗ óc chó theo 2 ảnh tham khảo |
-| 6 | Danh sách góc & ảnh Blender | chờ chủ nhà | `version6/06-views/` (11 ảnh, `viewlist.md`) | Thêm góc bếp + bàn ăn và góc phòng khách nhìn ra cửa chính |
-| 7 | Ảnh AI nội thất | chờ chủ nhà | `version6/07-stills/<id>.png` (11 ảnh, chỉ giữ bản đúng cuối cùng mỗi góc) | cả 11 ảnh đã soi và sửa xong; s06/s07 sinh lại bằng tài khoản Gemini Pro |
-| 8 | Bộ ảnh hoàn chỉnh | chờ chủ nhà | `version6/08-final/` (11 ảnh đánh số + `contact-sheet.jpg`) | |
+| 6 | Danh sách góc & ảnh Blender | chờ chủ nhà | `version7/06-views/` (15 ảnh, `viewlist.md`) | Thêm góc bếp + bàn ăn và góc phòng khách nhìn ra cửa chính |
+| 7 | Ảnh AI nội thất | chờ chủ nhà | `version7/07-stills/<id>.png` (15 ảnh, chỉ giữ bản đúng cuối cùng mỗi góc) | 8 ảnh đổi trong v7 đã soi |
+| 8 | Bộ ảnh hoàn chỉnh | chờ chủ nhà | `version7/08-final/` (15 ảnh đánh số + `contact-sheet.jpg`) | |
 
 Trạng thái: chưa làm · đang làm · chờ chủ nhà · đã duyệt · đang sửa · cũ (cần làm lại)
 
@@ -58,3 +59,4 @@ Trạng thái: chưa làm · đang làm · chờ chủ nhà · đã duyệt · �
 - 2026-12-12 — Tách hai trang riêng dùng chung một link: `index.html` (tự chọn) → `m.html` (app điện thoại 5 tab, thiết kế bởi Claude Design) hoặc `desktop.html`. Thêm PWA (manifest, service worker, icon). Đồng bộ font: số dạng lining (hết lỗi "1" giống "I"), dùng đủ độ đậm 500/600/700, một quy tắc chữ cho cả hai trang.
 - 2026-12-12 — Showcase lên GitHub Pages (repo ryannguyen95/nha-tam-dan, https://ryannguyen95.github.io/nha-tam-dan/), PWA cài độc lập, deploy tự động bằng `deploy_pages.sh`.
 - 2026-12-12 — GitHub Pages is the final and only delivery link; claude.ai artifact retired, no longer maintained (user decision)
+- 2026-12-12 — **version7:** tủ âm tường 1,6 m, WC 1,6 × 1,7 m (chủ nhà chọn, không đổi diện tích nhà). Chủ nhà yêu cầu làm liền từ mặt bằng tới web showcase.
