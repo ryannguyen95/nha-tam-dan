@@ -248,6 +248,20 @@ inside this design (same classes), never a redesign. New views appear automatica
   The script needs ImageMagick (`magick`); the Vietnamese texts for materials and the design
   language live at the top of `build_showcase.py`.
 
+### 9b. Deploy to GitHub Pages (real PWA, no claude.ai header)
+The showcase is also hosted at **https://ryannguyen95.github.io/nha-tam-dan/** (public repo
+`ryannguyen95/nha-tam-dan` holds the whole project folder; `*.blend`, `*.blend1`, `*.mp4` are git-ignored). On this host the
+PWA installs as a standalone app (no header), with offline cache. `.github/workflows/pages.yml` publishes
+`output/<current version>/10-showcase/` (minus `design-prompt.md`) on every push to `main` that touches `STATUS.md` or a `10-showcase`.
+
+**After any change request (new version, new view/still, new BOQ quantities) do both, automatically:**
+1. Regenerate and approve as usual, update `output/STATUS.md` (`Version hiện tại`).
+2. `bash $S/deploy_pages.sh "<English commit message>"`: rebuilds the showcase, commits all changes, pushes, waits for the
+   workflow, prints the URL. It switches `gh` to `ryannguyen95` (Rynex rule) and restores the previous account. Commit messages
+   are English, no AI co-author line. Then also republish the claude.ai artifact (section 9) so both links stay in sync.
+Do not deploy before the client approved the change. The first deploy of a brand-new project needs `gh repo create`, then
+`gh api -X POST repos/<owner>/<repo>/pages -f build_type=workflow`.
+
 ## STATUS.md template
 
 ```markdown
